@@ -1,0 +1,11 @@
+{
+  "date": "2026-10-07",
+  "applied_to_slicer": false,
+  "source": "Creality Print 7.3 system K2 Plus 0.4 mm machine preset",
+  "required_change": "Pass chamber temperature and material into pinned Rcpilot START_PRINT",
+  "changed_lines": 1,
+  "preserved": "All remaining CFS load/cut/purge/tool-selection and prime-line commands",
+  "reason": "Existing START_PRINT passes only bed and nozzle; package defaults an omitted chamber request to zero",
+  "selected_upstream_commit": "547d63143a76ef632b253676369ead0c0c80b437",
+  "validation": "Text diff only. Actual slicing and printer execution pending."
+}
