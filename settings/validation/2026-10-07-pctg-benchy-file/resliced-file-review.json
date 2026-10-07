@@ -1,0 +1,12 @@
+{
+  "file": "Unbenannt.stl_PCTG_1h33m23s.gcode",
+  "sha256": "10a5802da0b54b65182105c5f49bb73f86749de60a0a00cc474304a320e2f569",
+  "printer_preset": "Creality K2 Plus 0.4 nozzle - Use This One",
+  "startup": "START_PRINT EXTRUDER_TEMP=260 BED_TEMP=85 CHAMBER_TEMP=45 MATERIAL=PCTG",
+  "pressure_advance": 0.105,
+  "source": "User saved machine startup edit in slicer, re-sliced and uploaded; no generated-file patch needed.",
+  "print_started": false,
+  "physical_CFS_slot": "Pending user confirmation",
+  "gcode_print_calibration_commands": [],
+  "selected_machine_start_captured": true
+}
