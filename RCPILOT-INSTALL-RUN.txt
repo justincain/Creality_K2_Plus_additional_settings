@@ -54,3 +54,11 @@ Factory X EI 42.2 / Y MZV 43.4 retained. Probe count 19x19, fresh mesh pending.
 Stock box/motor/printer-params cfg bytes unchanged. Complete CFS print lifecycle
 not tested. Factory temperature sensor cutoffs unchanged; operating limits stay
 350 nozzle / 120 bed / 60 chamber. See installed snapshot for dependency versions.
+
+STOCK CAMERAS COMPLETE
+Nozzle extra installed from pinned source after correcting standalone Entware
+PATH. Protected restart passed. MJPEG JPEG at 1280x720 received; explicit camera
+off verified. Ten-minute shutdown retained. Parked image dark; print-position
+quality not assessed. Front/chamber WebRTC and nozzle MJPEG entries registered.
+Chamber signaling service HTTP 200; browser WebRTC playback pending user check.
+Warm 19x19 default/PCTG mesh and printing remain pending.

@@ -1,6 +1,6 @@
 {
-  "latest_verified_config_snapshot": "snapshots/2026-10-07-stock-probe-installed",
-  "deployment_state": "Stock-probe core installed and ready; mesh/print verification pending; nozzle camera not yet installed",
+  "latest_verified_config_snapshot": "snapshots/2026-10-07-stock-cameras-installed",
+  "deployment_state": "Core and stock camera extra installed and ready; nozzle off, mesh/print verification pending",
   "selected_repo": "https://github.com/Rcpilot33/k2-improvements",
   "selected_commit": "547d63143a76ef632b253676369ead0c0c80b437"
 }
