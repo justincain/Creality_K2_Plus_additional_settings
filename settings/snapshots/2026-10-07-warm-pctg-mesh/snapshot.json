@@ -1,0 +1,49 @@
+{
+  "date": "2026-10-07",
+  "source_commit": "547d63143a76ef632b253676369ead0c0c80b437",
+  "printer_firmware": "1.1.6.1",
+  "cfs_firmware": "1.4.2",
+  "calibration": {
+    "bed_target": 85,
+    "chamber_target": 45,
+    "nozzle_standby": 140,
+    "bed_assist_target": 105,
+    "soak_minutes": 5,
+    "probe_count": [
+      19,
+      19
+    ],
+    "profiles": [
+      "default",
+      "85.0c_45.0c"
+    ],
+    "single_scan_shared_points": true,
+    "min_mm": -0.333,
+    "max_mm": 0.015,
+    "range_mm": 0.34800000000000003
+  },
+  "heater_targets_after_save": 0,
+  "protected_restart_verified": true,
+  "camera_hardware": "User deferred dirty/obstructed nozzle camera inspection or replacement; feed available when enabled; 600-second timeout preserved.",
+  "print_validation": "Pending tuned PCTG Benchy and CFS/file selections",
+  "private_archive": "/Users/jcain/AIFolders/K2-Plus-Installation-2026-10-07_132308/warm-pctg-mesh-config-source.tar.gz",
+  "backup_limit": "Readable archives and hashes verified; restoration not tested; no CFS or complete controller firmware image.",
+  "verification": {
+    "klipper_ready": true,
+    "motor_ready": true,
+    "save_config_pending": false,
+    "profiles_persisted_after_protected_restart": true,
+    "factory_input_shaper_retained": {
+      "x_type": "ei",
+      "x_hz": 42.2,
+      "y_type": "mzv",
+      "y_hz": 43.4
+    },
+    "runout_read_only_observation": {
+      "filament_detected": false,
+      "enabled": false,
+      "fluidd_warning_icon": "No filament detected; enable toggle is separate. No sensor setting changed."
+    },
+    "long_connection_handling": "Long-lived SSH and HTTP response connections closed during waits. Existing commands continued and were verified through fresh status queries; calibration was not resent."
+  }
+}

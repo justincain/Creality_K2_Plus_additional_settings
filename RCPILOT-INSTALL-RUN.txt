@@ -62,3 +62,20 @@ off verified. Ten-minute shutdown retained. Parked image dark; print-position
 quality not assessed. Front/chamber WebRTC and nozzle MJPEG entries registered.
 Chamber signaling service HTTP 200; browser WebRTC playback pending user check.
 Warm 19x19 default/PCTG mesh and printing remain pending.
+
+WARM PCTG MESH COMPLETE
+Bed 85 C / chamber 45 C, nozzle standby 140 C, five-minute soak. Installed
+M191 bed assist used 105 C and restored the requested 85 C; factory chamber
+heater power sharing preserved. Tilt adjustment, Z homing and full 19x19 scan
+completed. Identical 361-point default and 85.0c_45.0c profiles saved. Measured
+range 0.348 mm; no bed-shim changes made. Protected SAVE_CONFIG host/firmware
+restart completed; motor_ready true, save_config_pending false, targets zero.
+Input shaping EI 42.2 Hz X / MZV 43.4 Hz Y retained.
+Long request sockets closed during waits; fresh status and response logs
+confirmed existing commands completed. Calibration was not resent.
+Private archive CRC/readability and SHA256 verified; restoration not tested.
+Runout sensor inspected only at user request: disabled and filament not
+detected; Fluidd alert icon tracks detection separately from enable toggle.
+Nozzle hardware/image quality deferred by user; 600-second shutoff retained.
+Separate Creality Print machine preset added; selection and sliced G-code still
+pending. Tuned PCTG profiles unchanged. Benchy/CFS operation not yet tested.

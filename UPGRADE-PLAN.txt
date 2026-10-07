@@ -18,10 +18,13 @@ restart recovered a transient MCU/touchscreen exception; ready and motor-ready
 verified afterward. Chamber WebRTC entry registered; nozzle MJPEG appears after
 NOZZLE_CAM_ON. Nozzle image is poor; user deferred inspection/replacement.
 Ten-minute nozzle shutoff retained. Camera off for physical calibration.
-Warm calibration is underway at bed 85 C / chamber 45 C, using the package's
-105 C bed assist. Factory power-sharing protection remains intact. Fresh 19x19
-default and temperature-specific PCTG profiles remain pending until saved and
-restart verified. No Benchy or long print has run; CFS lifecycle not tested.
+Warm calibration completed at bed 85 C / chamber 45 C after five-minute soak.
+Package bed assist reached 105 C and restored 85 C; factory power-sharing
+protection remained intact. Identical complete 19x19 default and 85.0c_45.0c
+profiles saved; protected restart and motor-ready verified. Mesh range 0.348 mm.
+All heater targets zero afterward. No Benchy or long print has run; CFS lifecycle
+not tested. Runout warning inspected read-only; no filament detected and sensor
+disabled at idle; no sensor settings changed.
 Separate Rcpilot machine preset added to Creality Print 7.3; active selection and
 sliced-G-code verification pending. Tuned material/process profiles unchanged.
 
@@ -69,5 +72,5 @@ Keep backups private under /Users/jcain/AIFolders. Local repo root configs are
 historical references, not live deployment inputs. Local commits and snapshot tags are authorized; no push is authorized.
 
 PRINT-STEP INPUTS
-Bed clear, CFS slot, tuned PCTG Benchy file and long-print file are deferred until
-printing. Do not use factory PLA Benchy G-code by changing temperatures alone.
+Bed clear and chamber door/lid closed confirmed before calibration. CFS slot,
+tuned PCTG Benchy file and long-print file are still needed for printing. Do not use factory PLA Benchy G-code by changing temperatures alone.
