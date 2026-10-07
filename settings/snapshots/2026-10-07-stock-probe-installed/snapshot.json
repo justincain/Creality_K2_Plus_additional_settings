@@ -1,0 +1,252 @@
+{
+  "input_shaper": {
+    "shaper_type": "mzv",
+    "shaper_type_x": "ei",
+    "damping_ratio_x": 0.1,
+    "shaper_freq_x": 42.2,
+    "shaper_type_y": "mzv",
+    "damping_ratio_y": 0.1,
+    "shaper_freq_y": 43.4
+  },
+  "probe_count": [
+    19,
+    19
+  ],
+  "configured_safety_cutoffs": {
+    "extruder": 390.0,
+    "heater_bed": 135.0,
+    "heater_generic chamber_heater": 80.0
+  },
+  "published_operating_limits": {
+    "nozzle": 350,
+    "bed": 120,
+    "chamber": 60
+  },
+  "mesh_profiles": [],
+  "motor_ready": true,
+  "installer_result": {
+    "returncode": 0,
+    "summary": {
+      "installed": 8,
+      "skipped": 3,
+      "failed": 0
+    },
+    "complete": true
+  },
+  "source_commit": "547d63143a76ef632b253676369ead0c0c80b437",
+  "moonraker_commit": "70685677006ac3becd123650db3e60cd1eb56f88",
+  "packages": [
+    "ca-bundle - 20250419-2",
+    "curl - 8.15.0-2",
+    "entware-opt - 227000-3",
+    "entware-release - 2025.05-1",
+    "entware-upgrade - 1.0-1",
+    "findutils - 4.10.0-1",
+    "git - 2.50.1-2",
+    "git-http - 2.50.1-2",
+    "grep - 3.12-1",
+    "jq - 1.8.1-2",
+    "libatomic - 8.4.0-12",
+    "libc - 2.27-12",
+    "libcurl - 8.15.0-2",
+    "libgcc - 8.4.0-12",
+    "libnghttp2 - 1.66.0-1",
+    "libopenssl - 3.5.5-1",
+    "libpcre2 - 10.47-1",
+    "libpthread - 2.27-12",
+    "librt - 2.27-12",
+    "libssp - 8.4.0-12",
+    "libstdcpp - 8.4.0-12",
+    "locales - 2.27-9",
+    "openssh-sftp-server - 10.2_p1-1",
+    "opkg - 2025.11.05~80503d94-1",
+    "terminfo - 6.4-3",
+    "unzip - 6.0-9",
+    "wget-ssl - 1.25.0-4",
+    "zlib - 1.3.1-1",
+    "zoneinfo-asia - 2025c-1",
+    "zoneinfo-core - 2025c-1",
+    "zoneinfo-europe - 2025c-1"
+  ],
+  "python_packages": [
+    "apprise==1.9.8",
+    "certifi==2026.7.22",
+    "charset-normalizer==3.5.2",
+    "click==8.1.8",
+    "dbus-fast==2.28.0",
+    "distro==1.9.0",
+    "idna==3.20",
+    "ifaddr==0.2.0",
+    "importlib_metadata==8.7.1",
+    "inotify-simple==2.0.1",
+    "Jinja2==3.1.6",
+    "ldap3==2.9.1",
+    "libnacl==2.1.0",
+    "lmdb==1.7.3",
+    "Markdown==3.9",
+    "MarkupSafe==3.0.4",
+    "oauthlib==4.0.0",
+    "paho-mqtt==2.1.0",
+    "pillow==11.2.1",
+    "preprocess_cancellation==0.2.1",
+    "pyasn1==0.6.4",
+    "pyserial==3.4",
+    "python-periphery==2.4.1",
+    "PyYAML==6.0.3",
+    "requests==2.32.5",
+    "requests-oauthlib==2.0.0",
+    "smart_open==7.5.0",
+    "streaming-form-data==1.19.1",
+    "tornado==6.5.5",
+    "urllib3==2.6.3",
+    "wrapt==2.5.0",
+    "zeroconf==0.148.0",
+    "zipp==3.23.1"
+  ],
+  "date": "2026-10-07",
+  "timezone": "America/Phoenix",
+  "printer_firmware": "1.1.6.1",
+  "cfs_firmware": "1.4.2",
+  "files": [
+    {
+      "path": "sensorless.cfg",
+      "mode": "0o755",
+      "symlink": false,
+      "link": null,
+      "sha256": "9d635c7410d49325fbca7f70108451fbac39f6d5b3fed06e49a9507934764a55"
+    },
+    {
+      "path": "factory_printer.cfg",
+      "mode": "0o755",
+      "symlink": false,
+      "link": null,
+      "sha256": "7ea5a74d59f560b6a19c23e2e89fec8ccdba3ea26b3535cb9a054914f6b0c284"
+    },
+    {
+      "path": "motor_control.cfg",
+      "mode": "0o644",
+      "symlink": false,
+      "link": null,
+      "sha256": "19bfced4b414347e9c13b3e5da3db9702dee40211b809bdd880559fb2bc3afbc"
+    },
+    {
+      "path": "printer_params.cfg",
+      "mode": "0o755",
+      "symlink": false,
+      "link": null,
+      "sha256": "4b930317a80cbe559e861f2526ab7e8ecdc789973f0eb6676b4e50fe5fc93bb5"
+    },
+    {
+      "path": "printer.cfg",
+      "mode": "0o644",
+      "symlink": false,
+      "link": null,
+      "sha256": "ec411a1b87b8fa9acc8ebde76e54c6a3e0528410c17d10aaae87edc030067e03"
+    },
+    {
+      "path": "gcode_macro.cfg",
+      "mode": "0o644",
+      "symlink": false,
+      "link": null,
+      "sha256": "e0227cf9d1569e4b8b4519a1b6f3523365aee2cb786dc710ea7ae887e9f5d73a"
+    },
+    {
+      "path": "box.cfg",
+      "mode": "0o755",
+      "symlink": false,
+      "link": null,
+      "sha256": "5e152bfcf7103895aca4d46340ea8b2e792f263538933cd881a989b3bdcc649a"
+    },
+    {
+      "path": "updates/fluidd.cfg",
+      "mode": "0o644",
+      "symlink": false,
+      "link": null,
+      "sha256": "ad29f4e221816a33ae53eda7b2254be70b6bc22f168fd0e3759fa60968f98486"
+    },
+    {
+      "path": "custom/k2_start_print_fast_stop.cfg",
+      "mode": "0o644",
+      "symlink": true,
+      "link": "/mnt/UDISK/root/k2-improvements/features/macros/start_print/k2_start_print_fast_stop.cfg",
+      "sha256": "b87cde484ea388725f36ff5989e312db13915679b155f86aa9d0af57ec80aefc"
+    },
+    {
+      "path": "custom/start_print.cfg",
+      "mode": "0o644",
+      "symlink": true,
+      "link": "/mnt/UDISK/root/k2-improvements/features/macros/start_print/start_print.cfg",
+      "sha256": "7721c2e58619672d30f7dd97eb86700a68fe119e438fe047ffd842d72cffa9e4"
+    },
+    {
+      "path": "custom/main.cfg",
+      "mode": "0o644",
+      "symlink": false,
+      "link": null,
+      "sha256": "984b56b56f4349ed472228cbeef5c53680a3a9122046f9d7c2b65136d6d457e1"
+    },
+    {
+      "path": "custom/screws_tilt_adjust.cfg",
+      "mode": "0o644",
+      "symlink": true,
+      "link": "/mnt/UDISK/root/k2-improvements/features/screws_tilt_adjust/screws_tilt_adjust.cfg",
+      "sha256": "9ab43930c9f366cc35b6a944b160e745ec3488df0d33e7d24c59806c4db11208"
+    },
+    {
+      "path": "custom/overrides.cfg",
+      "mode": "0o644",
+      "symlink": false,
+      "link": null,
+      "sha256": "f86c729bcfa86b3e0d5b0a4ee034bb73534726bec77cbc9ae36e9c90fdc2caf1"
+    },
+    {
+      "path": "custom/m191_settings.cfg",
+      "mode": "0o644",
+      "symlink": true,
+      "link": "/mnt/UDISK/root/k2-improvements/features/macros/m191/m191_settings.cfg",
+      "sha256": "56005f55689f21949e479c8d8f8113cc58b4a8c9bf60226a4408892b88274159"
+    },
+    {
+      "path": "custom/firmware_11313.cfg",
+      "mode": "0o644",
+      "symlink": true,
+      "link": "/mnt/UDISK/root/k2-improvements/features/macros/overrides/firmware_11313.cfg",
+      "sha256": "b80a044cb763f7d7e8fc4bc48ef2e664b8e3c4a523010f19933630a3216fd210"
+    },
+    {
+      "path": "custom/bed_mesh.cfg",
+      "mode": "0o644",
+      "symlink": true,
+      "link": "/mnt/UDISK/root/k2-improvements/features/macros/bed_mesh/bed_mesh.cfg",
+      "sha256": "1b20554ab622a8640ac898ad4959f4d56529b13da0bfb52fcf7a3d738c39c138"
+    },
+    {
+      "path": "custom/k2_prtouch_safe_xy.cfg",
+      "mode": "0o644",
+      "symlink": true,
+      "link": "/mnt/UDISK/root/k2-improvements/features/macros/start_print/k2_prtouch_safe_xy.cfg",
+      "sha256": "d011df01d8d6ce32b77d123260e48f20396b7e339a0f4417a8c03a8f0503ef18"
+    },
+    {
+      "path": "custom/m191.cfg",
+      "mode": "0o644",
+      "symlink": true,
+      "link": "/mnt/UDISK/root/k2-improvements/features/macros/m191/m191.cfg",
+      "sha256": "22e38438543c9762847f38ec02701da62dfafe509c4416c10680b1d8798b2d67"
+    },
+    {
+      "path": "custom/k2_m141_guard.cfg",
+      "mode": "0o644",
+      "symlink": true,
+      "link": "/mnt/UDISK/root/k2-improvements/features/macros/m191/k2_m141_guard.cfg",
+      "sha256": "f763dab45b3bac708ada5cdb2ed1c263a42bef6d61109b8ce2f90c51e262e52a"
+    }
+  ],
+  "configuration_capture": "Active config values copied with source symlink targets recorded; symlinks flattened only in Git for review. Private archive preserves symlinks and source tree.",
+  "calibration_pending": "Create 19x19 default before first print",
+  "print_validation": "Not performed; CFS lifecycle operation not tested",
+  "restart_incident": "Host restart triggered MCU connect/shutdown errors and a transient touchscreen unknown exception. Upstream firmware-reset recovery succeeded; seven stable ready/motor-ready samples over 30s; user confirmed screen normal.",
+  "temperature_cutoffs": "Identical to fresh factory configuration; these sensor cutoffs are distinct from published operating limits.",
+  "private_backup": "/Users/jcain/AIFolders/K2-Plus-Installation-2026-10-07_132308/stock-probe-installed-config-source.tar.gz",
+  "excluded_from_git": "Moonraker database/config/auth, logs, credentials, private IPs, print files and timestamped autosave duplicates"
+}

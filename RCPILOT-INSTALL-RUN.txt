@@ -43,3 +43,14 @@ Rollback: consult private backup ROLLBACK.txt. Verification is not a tested
 restoration or complete firmware image; CFS firmware is not included. A factory
 reset after modifications may leave system files. Diagnose before reattempting;
 use a verified recovery image only if system-file restoration is required.
+
+CORE INSTALLATION COMPLETE
+Pinned official stock-probe workflow: 8 installed, 3 skipped, zero failed.
+Initial SSH bootstrap interruption recovered using upstream Entware installer;
+startup hooks and SFTP verified complete. Host restart triggered MCU key298
+errors; the upstream firmware-reset recovery succeeded. UI exception cleared,
+Klipper and K2 motor_ready stayed ready across seven samples / 30 seconds.
+Factory X EI 42.2 / Y MZV 43.4 retained. Probe count 19x19, fresh mesh pending.
+Stock box/motor/printer-params cfg bytes unchanged. Complete CFS print lifecycle
+not tested. Factory temperature sensor cutoffs unchanged; operating limits stay
+350 nozzle / 120 bed / 60 chamber. See installed snapshot for dependency versions.
