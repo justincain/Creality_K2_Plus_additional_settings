@@ -1,0 +1,82 @@
+{
+  "snapshot": "post-factory-calibration",
+  "date": "2026-10-07",
+  "timezone": "America/Phoenix",
+  "printer_firmware": "1.1.6.1",
+  "cfs_firmware": "1.4.2",
+  "state": "Configuration captured after factory setup, before bootstrap; no package macros installed at capture",
+  "input_shaper": {
+    "x": {
+      "type": "ei",
+      "frequency_hz": 42.2
+    },
+    "y": {
+      "type": "mzv",
+      "frequency_hz": 43.4
+    }
+  },
+  "pressure_advance": {
+    "stock_config": 0.038,
+    "material_profile_value": "not yet inspected"
+  },
+  "private_backup": "/Users/jcain/AIFolders/K2-Plus-Installation-2026-10-07_132308/post-factory-calibration-config.tar.gz",
+  "files": [
+    {
+      "file": "config/printer.cfg",
+      "printer_path": "/mnt/UDISK/printer_data/config/printer.cfg",
+      "sha256": "b579a3e5fe45005bdef03cbf11e47a833f167c3d13ff194952b0f0a4593cb13b",
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0
+    },
+    {
+      "file": "config/gcode_macro.cfg",
+      "printer_path": "/mnt/UDISK/printer_data/config/gcode_macro.cfg",
+      "sha256": "e0227cf9d1569e4b8b4519a1b6f3523365aee2cb786dc710ea7ae887e9f5d73a",
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0
+    },
+    {
+      "file": "config/box.cfg",
+      "printer_path": "/mnt/UDISK/printer_data/config/box.cfg",
+      "sha256": "5e152bfcf7103895aca4d46340ea8b2e792f263538933cd881a989b3bdcc649a",
+      "mode": "0o755",
+      "uid": 0,
+      "gid": 0
+    },
+    {
+      "file": "config/sensorless.cfg",
+      "printer_path": "/mnt/UDISK/printer_data/config/sensorless.cfg",
+      "sha256": "9d635c7410d49325fbca7f70108451fbac39f6d5b3fed06e49a9507934764a55",
+      "mode": "0o755",
+      "uid": 0,
+      "gid": 0
+    },
+    {
+      "file": "config/motor_control.cfg",
+      "printer_path": "/mnt/UDISK/printer_data/config/motor_control.cfg",
+      "sha256": "19bfced4b414347e9c13b3e5da3db9702dee40211b809bdd880559fb2bc3afbc",
+      "mode": "0o644",
+      "uid": 0,
+      "gid": 0
+    },
+    {
+      "file": "config/printer_params.cfg",
+      "printer_path": "/mnt/UDISK/printer_data/config/printer_params.cfg",
+      "sha256": "4b930317a80cbe559e861f2526ab7e8ecdc789973f0eb6676b4e50fe5fc93bb5",
+      "mode": "0o755",
+      "uid": 0,
+      "gid": 0
+    },
+    {
+      "file": "config/factory_printer.cfg",
+      "printer_path": "/mnt/UDISK/printer_data/config/factory_printer.cfg",
+      "sha256": "7ea5a74d59f560b6a19c23e2e89fec8ccdba3ea26b3535cb9a054914f6b0c284",
+      "mode": "0o755",
+      "uid": 0,
+      "gid": 0
+    }
+  ],
+  "limits": "Configuration snapshot only; not a tested restore or firmware/CFS image. No credentials or database included."
+}

@@ -1,0 +1,45 @@
+RCPILOT33 INSTALLATION RUN — 2026-10-07
+Target K2 Plus <printer-ip> / printer 1.1.6.1 / CFS 1.4.2.
+Selected top-level commit: 547d63143a76ef632b253676369ead0c0c80b437.
+Full pinned source archive SHA256:
+47295364b8e924f4c576337aca2a0b63a14fc1000d83f91eacf84cdba1892fd7
+
+Preparation: local Mac Darwin/chltmc01; dedicated SSH key works.
+Printer standby, virtual SD inactive, all heater targets zero, motor_ready true.
+Pre-reset backup directory:
+/Users/jcain/AIFolders/K2-Plus-Pre-Reset-2026-10-07_114624
+Configuration/LMDB backup taken during a brief Moonraker-only stop/start.
+Klipper was not restarted for backup. Archives streamed directly to the Mac.
+Whole stored-print directory backed up: 87 files, 1,672,929,110 file bytes.
+All archives readable with CRC checks; 163 config/print files matched source hashes.
+Standard factory reset sent after final idle check; wipe.sock replied "ok".
+Awaiting reset completion and user on-screen setup. Installation not started.
+
+Execution method after reset and stock screen setup:
+- Upload/extract the exact archived source in /tmp; run its unmodified internal
+  bootstrap/bootstrap.sh --no-menu. It provisions Entware and better-root.
+- Its repository refresh accepts branch names, not arbitrary commit IDs. Clone
+  normally, then explicitly detach at the selected SHA BEFORE opening the menu.
+  Check the installed checkout's SHA and clean state against the staged source.
+  Do not claim K2_BRANCH=<SHA> works: git clone --branch requires an existing ref.
+- Open pinned menu.sh and choose stock probe / no-Cartographer setup. Track
+  every result, including its final protected restart. Any failed component is
+  an incomplete installation even if the menu continues.
+- Retain actual dependency versions: installer currently fetches Jacob10383
+  Moonraker k2 branch (70685677006ac3becd123650db3e60cd1eb56f88), Rcpilot33 Fluidd
+  v1.37.4 asset SHA256 5f2d716ceb5d7a62a784436608728e5aacfe87cb7b1a30ab386f6089206ca6fa,
+  and current Entware/Python package resolutions. Top-level pin alone does not
+  freeze these external packages. Check again at execution and record installed
+  commits, release asset and package versions.
+- Suppress the skip-setup installer's full system_config JSON output from logs
+  and tools; it can expose unrelated account data. Record outcome only.
+- Require Klipper ready AND stock motor_control.motor_ready; all heater targets
+  remain zero until the separately prepared calibration/test step.
+- Stock nozzle camera is a separate menu addition. Retain 600-second shutdown.
+- No upgrade temperature/profile is silently substituted for the user's tuned
+  3D-Fuel Pro PCTG profile in Creality Print. Print Calibration must be disabled.
+
+Rollback: consult private backup ROLLBACK.txt. Verification is not a tested
+restoration or complete firmware image; CFS firmware is not included. A factory
+reset after modifications may leave system files. Diagnose before reattempting;
+use a verified recovery image only if system-file restoration is required.

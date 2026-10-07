@@ -1,0 +1,88 @@
+CURRENT SCOPE UPDATE — 2026-10-07
+First-stage candidate is the selected pinned no-carto software bundle: mesh/startup,
+chamber heating, Fluidd/chamber camera and its additional tools/QOL features.
+Nozzle-camera integration is a separate addition within this stage.
+See NO-CARTO-INSTALLATION-SCOPE.txt for actual calls, defaults and pre-install gates.
+This supersedes the earlier restriction to a mesh-only first installation below.
+It does not claim adaptive meshing is automatically installed by no-carto.sh.
+
+K2 PLUS — ACTIVE UPGRADE PLAN
+2026-10-07, America/Phoenix
+This is the current execution plan. Earlier research remains supporting evidence;
+it is not a queue of changes to apply automatically.
+
+CURRENT STATE
+Stock printer configuration restored after the profile-bed experiment. Its new
+module and configuration section were removed. Stock remained ready over ten
+samples / 30 seconds. No print, heating or motion test has been performed by this
+work. The authorized SSH key remains installed. Local repo documentation changed;
+no commit or push occurred.
+The custom profile-bed experiment is withdrawn from the active deployment plan.
+Its root cause is unresolved; do not describe it as an installed improvement.
+
+TARGET AND ORDER
+1. Faster startup from one fresh stock-probe regional/adaptive mesh.
+2. Review thermal handoff and chamber heating as a separate change.
+3. Fluidd chamber and stock nozzle-camera integration, retaining nozzle shutoff.
+4. V3 right-angle Cartographer after its arrival, expected in about a week.
+The 80 C chamber-cap increase remains a candidate for its own hardware/thermal
+qualification. It is neither automatically accepted nor excluded.
+
+SELECTED SOFTWARE
+Continue gmanrally/k2-improvements, pinned at
+382ee07a65d2b44adab85a8ef11825655bc70f02.
+No switch to another installer, no stacked KAMP-K2 installation and no bespoke
+unrelated opening upgrade. Architecture references remain research only.
+Exact printer 1.1.6.1 + CFS 1.4.2 compatibility is not yet established.
+
+FIRST DELIVERABLE — ONE REVIEWABLE MESH INSTALLATION UNIT
+Before another printer change, prepare the precise file diff, installation steps,
+dependency list and rollback for the stock-probe mesh feature. State why each
+replacement is required and which existing routines remain responsible for CFS.
+The selected package itself does not automatically enable adaptive stock meshing;
+its no-carto installer is broader than this feature. Do not represent a partial
+manual installation as the full package, or execute the broad installer merely
+to obtain one mesh behavior.
+Resolve actual handler ownership, early preparation versus object geometry timing,
+thermal consistency, native regional behavior and retained compensation. Prefer
+the native path if it meets the required outcomes; otherwise explain and review
+the necessary adaptation. An unanswered integration question is not an install-ready
+result. Do not change probe/core modules speculatively to get a timing reduction.
+
+FIRST INSTALLATION BOUNDARY
+Apply only the completed mesh installation unit and its demonstrated dependencies
+while idle, after a fresh affected-state backup. Keep stock CFS load/unload/cut/
+change/purge/pause/resume/cancel/end routines unless a required replacement has
+been explicitly reviewed for equivalent behavior. Keep a real full-bed fallback.
+Do not bundle a chamber-cap increase, camera activation, UI migration, Cartographer
+or unrelated service changes into this first step.
+
+TEST AND LONG-PRINT GATE
+Use a Benchy sliced with the user's tuned 3D-Fuel Pro PCTG settings, not factory
+PLA G-code with only its temperature changed. Factory Benchy geometry may be used
+if available, but PLA motion/flow/cooling settings are not the tuned PCTG profile.
+Record startup/mesh timing, first-layer coverage and quality, CFS preparation,
+completion and heater shutdown. Benchy alone cannot validate a large regional mesh;
+check representative long-job first-layer footprint/coverage before releasing it.
+Reserve time for rollback. If installation/startup/test fails, restore the prior
+state and verify ready; do not start the long print on a failed experiment.
+The bed-clear, material-slot, PCTG test-file and long-file details are needed at the
+printing step. They do not block preparing the upgrade or justify guessing them.
+
+IF TODAY'S WINDOW IS TOO SHORT
+Say plainly that the mesh upgrade is not yet ready for deployment. Do not substitute
+an easier unrelated change and call that progress toward the mesh goal. The user
+chooses whether to delay the long print; do not silently postpone the upgrade or
+assume a production deadline authorizes an unreviewed installer.
+
+TRACKING
+Use /Users/jcain/github/Creality_K2_Plus_additional_settings for reviewed sources,
+installation/rollback instructions and results. Existing root configurations are
+historical references, not deployment inputs. Keep backups under AIFolders and
+publish/commit only within the user's authorized scope.
+
+IMMEDIATE NEXT WORK
+Finish the first mesh installation unit locally, using the archived exact-firmware
+sources and selected pinned package. Resolve remaining idle-only evidence with
+read-only printer checks. Present the actual file set and expected behavior before
+applying any further printer changes. No claim of install readiness is made now.

@@ -1,0 +1,102 @@
+RCPILOT33 — INITIAL PINNED COMPARISON
+2026-10-07, America/Phoenix
+Research revision: 547d63143a76ef632b253676369ead0c0c80b437 (2026-10-03).
+Previously selected baseline: gmanrally 382ee07a65d2b44adab85a8ef11825655bc70f02.
+Sources downloaded and hashed as data; no installer, guard, reset, camera or printer
+operation executed in this review. No baseline switch or overlapping install applied.
+
+ASSESSMENT
+Rcpilot33 is the strongest new candidate found for a controlled stock-probe install
+followed by conversion to the user's ordered V3. It merits a proposed baseline
+change because its actual code addresses relevant gaps: grouped/protected restarts,
+stock-path separation, explicit saved-mesh loading, configurable chamber control
+and scoped nozzle-stream process cleanup. Do not select it solely for newer dates
+or menu presentation. Exact firmware preflight and affected-state backup remain.
+
+DOCUMENTED TEST SCOPE
+README/VALIDATION report stock, direct Cartographer and conversion workflows on
+1.1.3.13, 1.1.5.2 and 1.1.5.5. Neither establishes this 1.1.6.1 + CFS 1.4.2 pair.
+The validation report also distinguishes historical PASS results from a newer
+Cartographer plugin-main rollout with a remaining release gate. PCTG and full CFS
+error/recovery acceptance for this machine remain unestablished by this review.
+
+RESTART DESIGN — DIRECTLY RELEVANT
+scripts/klippy_code_restart.sh restarts the host to load changed Python modules,
+then calls the firmware-reset/stabilization helper. Configuration changes use the
+firmware helper. Whole-setup installers can defer repeated resets until completion.
+scripts/firmware_restart.sh waits for stock motor_control.motor_ready after the API
+reports ready and verifies API readiness again before returning success.
+Its intent explicitly addresses stock motor initialization faults after a host-only
+restart. This is stronger than the earlier untested /tmp marker G28 guard.
+It still requires verification against the actual motor-controller object/schema
+on 1.1.6.1; no helper was run here. The failed custom experiment's traceback is a
+relevant motivation, not proof that this helper will fix that exact exception.
+
+STOCK INSTALLER
+The menu's stock setup includes Entware, better-root-safe, better-init, skip-setup,
+Moonraker, Fluidd, screw-tilt support, abort_homing, save-config-restart,
+virtual-sdcard-guard and macros. It checks for an installed Cartographer and refuses
+to treat conversion back to stock as an ordinary no-carto install.
+The root no-carto.sh and menu stock path are not byte-identical feature selections;
+the menu path explicitly includes virtual-sdcard-guard. Choose one entry point and
+record its exact plan rather than assume all named entry points equivalent.
+The menu can continue after a component failure, then reports failure counts. Its
+final summary is an acceptance input; do not treat completion of the menu as proof
+that all components succeeded or start a print after a failed component/reset.
+
+MESH BEHAVIOR — DIFFERENT CHOICE
+Stock START_PRINT calls MESH_IF_NEEDED and then explicitly loads the matching
+bed/chamber-temperature profile, optionally including a plate identity.
+Cartographer's adaptive branch is conditional; the pinned stock path does not
+issue erondiel's unconditional model-loading commands.
+Stock defaults remain 19x19. Creating a missing temperature profile includes a
+five-minute bed soak by default. Existing profile reuse can reduce later startup
+but is not fresh adaptive stock-probe meshing each print. For this project, choose
+and document reuse versus fresh mesh, density and thermal stabilization deliberately.
+Do not promise faster fresh meshing from this installer on stock hardware.
+Bed count and saved-profile compatibility need verification before using historical
+9x9 profiles with a 19x19 active configuration.
+
+CHAMBER WORKFLOW
+M191 has configurable assistance/circulation/restoration parameters and input checks.
+S0 controls the chamber instead of turning off all heaters. START_PRINT comments and
+sequencing account for waiting until chamber heating and bed restoration complete
+before soaking/probing. Review the helper's actual fan mapping, movement bounds,
+thermal cancellation and restoration with this machine's firmware.
+No PCTG profile or chamber 80 C target is selected by this comparison. The higher
+chamber-cap candidate remains separately qualified, not assumed rejected.
+
+CAMERA FEATURE
+Its separate stock nozzle-camera feature retains delayed_gcode 600-second off,
+uses stock power control and scopes ffmpeg cleanup by stream PID. It defaults to
+/dev/video2 and still stops cam_sub_app to obtain the device. That is progress on
+process ownership, but numeric device identity and coexistence with stock AI/CFS
+camera consumers still require verification. Auto-off is scheduled in Klipper;
+independent cleanup after host interruption remains an open issue.
+The gcode_shell_command runner uses subprocess.communicate with a configurable
+timeout, so reactor impact remains a review item rather than assumed resolved.
+No camera was activated. Fluidd/chamber stream is part of the base UI integration;
+nozzle stream is a selected extra, not automatically part of all stock paths.
+
+DEPENDENCIES AND ROLLBACK
+The repository has a dependency-preservation record with source/fork revisions and
+asset hashes. It also distinguishes preservation snapshots from installation-time
+tracking; a pinned top-level repo is not a complete lock of fetched dependencies.
+Verify the actual selected code/assets and Python/package environment and retain
+current Moonraker database, UI assets, services, links, configs and stock modules.
+Existing Stage One archive does not constitute complete DB/UI rollback.
+No factory reset is automatically authorized or assumed necessary because the
+README recommends a clean start. Current printer had the custom experiment removed;
+inspect its actual installation state and preserve tuned product profiles.
+
+NEXT DECISION
+A proposed switch to this fork has a concrete rationale: it supplies the integrated
+installation/recovery approach the user wanted while addressing multiple reviewed
+gaps. It has not been adopted automatically. Compare stock motor/API compatibility,
+CFS lifecycle and fetched dependencies on exact firmware, then choose one complete
+baseline. Do not layer Rcpilot33 bootstrap over gmanrally or erondiel installers.
+
+Evidence: rcpilot33/source-provenance.json records selected pinned files and hashes.
+Repository: https://github.com/Rcpilot33/k2-improvements
+Pinned paths under:
+https://github.com/Rcpilot33/k2-improvements/blob/547d63143a76ef632b253676369ead0c0c80b437/

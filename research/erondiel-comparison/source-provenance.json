@@ -1,0 +1,73 @@
+{
+  "repository": "https://github.com/erondiel/k2-improvements",
+  "commit": "9cf0dfdf90dc9c53566e5cc2a0d5a86f74ae45b7",
+  "commit_date": "2026-05-08T00:14:06Z",
+  "purpose": "Research comparison only. No source or installer executed; no baseline switch.",
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/erondiel/k2-improvements/9cf0dfdf90dc9c53566e5cc2a0d5a86f74ae45b7/README.md",
+      "sha256": "5062add67df221fb812cf91a1bc2836eadb9c04dc707dd31620c8bd66269cf3c"
+    },
+    {
+      "path": "no-carto.sh",
+      "url": "https://raw.githubusercontent.com/erondiel/k2-improvements/9cf0dfdf90dc9c53566e5cc2a0d5a86f74ae45b7/no-carto.sh",
+      "sha256": "5e8699bec80439ea609c8c0a73f11a4e3ffde3767083172c3f3dc1cb09c62117"
+    },
+    {
+      "path": "bootstrap.sh",
+      "url": "https://raw.githubusercontent.com/erondiel/k2-improvements/9cf0dfdf90dc9c53566e5cc2a0d5a86f74ae45b7/bootstrap.sh",
+      "sha256": "eca8cab4fab6944d2aecc5cbeedbb92f701cc82d0e6d5bc88db2ea3160965854"
+    },
+    {
+      "path": "menu.sh",
+      "url": "https://raw.githubusercontent.com/erondiel/k2-improvements/9cf0dfdf90dc9c53566e5cc2a0d5a86f74ae45b7/menu.sh",
+      "sha256": "122cd8410ee81664da253cf47e6ff626c3200183109b314225ba57f28a40f304"
+    },
+    {
+      "path": "features/macros/overrides/overrides.cfg",
+      "url": "https://raw.githubusercontent.com/erondiel/k2-improvements/9cf0dfdf90dc9c53566e5cc2a0d5a86f74ae45b7/features/macros/overrides/overrides.cfg",
+      "sha256": "17b6deb8bbc03185ebff4f2dfcfed2bebe1e5dc513188e05e7468ada2fa46982"
+    },
+    {
+      "path": "features/macros/start_print/start_print.cfg",
+      "url": "https://raw.githubusercontent.com/erondiel/k2-improvements/9cf0dfdf90dc9c53566e5cc2a0d5a86f74ae45b7/features/macros/start_print/start_print.cfg",
+      "sha256": "81ede8cd19c457f8e160cfaaec5ed41a7d7e362a55831bf8af43f07a0f4364c9"
+    },
+    {
+      "path": "features/macros/m191/m191.cfg",
+      "url": "https://raw.githubusercontent.com/erondiel/k2-improvements/9cf0dfdf90dc9c53566e5cc2a0d5a86f74ae45b7/features/macros/m191/m191.cfg",
+      "sha256": "8a14efce8f3bd68097851a96e0e263454bcf4f10b6641edac9def49ddb6df2cc"
+    },
+    {
+      "path": "features/abort_homing/README.md",
+      "url": "https://raw.githubusercontent.com/erondiel/k2-improvements/9cf0dfdf90dc9c53566e5cc2a0d5a86f74ae45b7/features/abort_homing/README.md",
+      "sha256": "7b87ade97d9621ba0439232f56a7ad1881bf6f8c0601e702e698b0abd617a0a6"
+    },
+    {
+      "path": "features/abort_homing/install.sh",
+      "url": "https://raw.githubusercontent.com/erondiel/k2-improvements/9cf0dfdf90dc9c53566e5cc2a0d5a86f74ae45b7/features/abort_homing/install.sh",
+      "sha256": "e89985275ac944c4c631e1de0c68769c3fc3bde3bc63551d0288f5835a7309dc"
+    },
+    {
+      "path": "features/abort_homing/patch_webhooks.py",
+      "url": "https://raw.githubusercontent.com/erondiel/k2-improvements/9cf0dfdf90dc9c53566e5cc2a0d5a86f74ae45b7/features/abort_homing/patch_webhooks.py",
+      "sha256": "da507359b2aa25fbbc58809bb365b5d271cf0d211bd3d66d1dd316f4d18f3a44"
+    },
+    {
+      "path": "features/motor-state-guard/README.md",
+      "url": "https://raw.githubusercontent.com/erondiel/k2-improvements/9cf0dfdf90dc9c53566e5cc2a0d5a86f74ae45b7/features/motor-state-guard/README.md",
+      "sha256": "97b69c506302cc3a82567eaa90369569e22145c428588ca39724bfc841a23f9b"
+    },
+    {
+      "path": "features/motor-state-guard/install.sh",
+      "url": "https://raw.githubusercontent.com/erondiel/k2-improvements/9cf0dfdf90dc9c53566e5cc2a0d5a86f74ae45b7/features/motor-state-guard/install.sh",
+      "sha256": "7fe3fdc292b5dc441fc3f54fdddee3d726b65ba4f1989ba875190865405e1e6a"
+    },
+    {
+      "path": "features/motor-state-guard/motor_state_guard.cfg",
+      "url": "https://raw.githubusercontent.com/erondiel/k2-improvements/9cf0dfdf90dc9c53566e5cc2a0d5a86f74ae45b7/features/motor-state-guard/motor_state_guard.cfg",
+      "sha256": "9db005aa20fc7e9c36d30bfd4f6f834bc179f3ff4b1d54b9c833553dcffbbe52"
+    }
+  ]
+}

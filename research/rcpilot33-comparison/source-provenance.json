@@ -1,0 +1,450 @@
+{
+  "repository": "https://github.com/Rcpilot33/k2-improvements",
+  "full_name": "Rcpilot33/k2-improvements",
+  "commit": "547d63143a76ef632b253676369ead0c0c80b437",
+  "commit_date": "2026-10-03T00:55:51Z",
+  "parent": null,
+  "files": [
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/README.md",
+      "sha256": "f15ba847c400e8a83c083af7ff5d3c83cae2a0ef248881e6b579fdd11d4fc0de"
+    },
+    {
+      "path": "bootstrap.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/bootstrap.sh",
+      "sha256": "b59404c8e24b568d082f0107be4ce39d24f5a855dbbc09d87b936ccc2a9a71e8"
+    },
+    {
+      "path": "bootstrap/better-root/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/bootstrap/better-root/install.sh",
+      "sha256": "db2751d5a8a97814904e4f241c77d6f592e9ca05c3bf6cdea3ee2d838686526a"
+    },
+    {
+      "path": "bootstrap/entware/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/bootstrap/entware/install.sh",
+      "sha256": "b9c4a76976d1767c974e00ca4685f0764d673e8aa6c4c7cc301fa6a39d482794"
+    },
+    {
+      "path": "features/abort_homing/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/abort_homing/install.sh",
+      "sha256": "eccb72ae3177141883fcff1d5dc30f7d309248303ff9f5f9457758a17f233e80"
+    },
+    {
+      "path": "features/axis_twist_compensation/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/axis_twist_compensation/install.sh",
+      "sha256": "e98c83838cbbd848232c3488d04c1e9984e3579e98e1cb022985aae2671e8091"
+    },
+    {
+      "path": "features/better-init/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/better-init/install.sh",
+      "sha256": "3a767bb86cc3c133a402666e648d6619c0e611a5252fd6f52f1dfae831a97d44"
+    },
+    {
+      "path": "features/better-root/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/better-root/install.sh",
+      "sha256": "a87c102baf72523029dd60277ef7404aa553c278f7bff681cc2dcb011cab3d58"
+    },
+    {
+      "path": "features/cartographer/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/cartographer/install.sh",
+      "sha256": "5bc4b74aa989cf84ebf0b71c39d3c09793591dbceac97d2298ce9aa089fcd208"
+    },
+    {
+      "path": "features/cartographer/install_plugin.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/cartographer/install_plugin.sh",
+      "sha256": "27fb34e00c2615d096df22c743d6bf19460c51af90152e950e6841eadef6be95"
+    },
+    {
+      "path": "features/cartographer/install_prtouch_version_compat.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/cartographer/install_prtouch_version_compat.sh",
+      "sha256": "7483b61a95a425687c1926ea34abf0260a948eb2dcc8b0a2ac746d55a324a391"
+    },
+    {
+      "path": "features/cartographer/install_touchscreen_compat.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/cartographer/install_touchscreen_compat.sh",
+      "sha256": "001d0e28802c62cf9834b7e91204775b282b2e7730aea62d8ff497d61aba922a"
+    },
+    {
+      "path": "features/cartographer/uninstall_touchscreen_compat.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/cartographer/uninstall_touchscreen_compat.sh",
+      "sha256": "9c83ebd136908bd09d36ced1b0d52ada4d12d6292681864fa647b7422436a05b"
+    },
+    {
+      "path": "features/entware/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/entware/install.sh",
+      "sha256": "b9c4a76976d1767c974e00ca4685f0764d673e8aa6c4c7cc301fa6a39d482794"
+    },
+    {
+      "path": "features/fluidd/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/fluidd/install.sh",
+      "sha256": "49908a4076df33cc8b3f0c7d3c22076f78968881988ef2290666c43ca5416222"
+    },
+    {
+      "path": "features/macros/bed_mesh/bed_mesh.cfg",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/macros/bed_mesh/bed_mesh.cfg",
+      "sha256": "1b20554ab622a8640ac898ad4959f4d56529b13da0bfb52fcf7a3d738c39c138"
+    },
+    {
+      "path": "features/macros/bed_mesh/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/macros/bed_mesh/install.sh",
+      "sha256": "6f46160db657f1ada37961e9f8456fdee11d44415d108e52a82f04838357e6e7"
+    },
+    {
+      "path": "features/macros/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/macros/install.sh",
+      "sha256": "f8f600d6c1a44cf07ae26f68e84425d0a68e475e206750715cc756065a96e46f"
+    },
+    {
+      "path": "features/macros/m191/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/macros/m191/install.sh",
+      "sha256": "64e74b0ebfcee8aa02920bfe3320fc27d38fb70a6a1e302b8af2be5d7ea2288d"
+    },
+    {
+      "path": "features/macros/m191/m191.cfg",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/macros/m191/m191.cfg",
+      "sha256": "22e38438543c9762847f38ec02701da62dfafe509c4416c10680b1d8798b2d67"
+    },
+    {
+      "path": "features/macros/overrides/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/macros/overrides/install.sh",
+      "sha256": "167d869583dc340330c8de238f9b65b840146707d216029baa4ead0b41d664e1"
+    },
+    {
+      "path": "features/macros/overrides/overrides.cfg",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/macros/overrides/overrides.cfg",
+      "sha256": "f86c729bcfa86b3e0d5b0a4ee034bb73534726bec77cbc9ae36e9c90fdc2caf1"
+    },
+    {
+      "path": "features/macros/start_print/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/macros/start_print/install.sh",
+      "sha256": "9f19bdc22d0528019f94872aa9f557877a2e03a950b65ab7be4946251faf15a5"
+    },
+    {
+      "path": "features/macros/start_print/install_fast_stop.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/macros/start_print/install_fast_stop.sh",
+      "sha256": "8567469af7f190cee4ba53d08f6d293316944a43197f415930e6a24a9ff2a3f4"
+    },
+    {
+      "path": "features/macros/start_print/start_print.cfg",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/macros/start_print/start_print.cfg",
+      "sha256": "7721c2e58619672d30f7dd97eb86700a68fe119e438fe047ffd842d72cffa9e4"
+    },
+    {
+      "path": "features/memory-diagnostics/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/memory-diagnostics/install.sh",
+      "sha256": "de2591450625a280c6dea9d4ea320967e22be825bf4e87fbf566d8bda7494769"
+    },
+    {
+      "path": "features/memory-diagnostics/uninstall.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/memory-diagnostics/uninstall.sh",
+      "sha256": "59c2d2910fea7337fc015d67514b9b5baa6034cf2f20866eba87f24632fd03b5"
+    },
+    {
+      "path": "features/moonraker/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/moonraker/install.sh",
+      "sha256": "136c279353b06915619a944d660a3547fef007f439628ef5ff09ca727ef564c4"
+    },
+    {
+      "path": "features/obico/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/obico/install.sh",
+      "sha256": "d5faf30ae5fa382d3b306b38d38a1eb3d7b1c8f38e1ce08055ca18077160a788"
+    },
+    {
+      "path": "features/prime_tower/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/prime_tower/install.sh",
+      "sha256": "f9e5105dbc1610b21fefe5dd377010e60212f89dcba29de261ba3a87a9c2b6a1"
+    },
+    {
+      "path": "features/r3men-bed/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/r3men-bed/install.sh",
+      "sha256": "ba632d29070c0ecd54b3e324e23b9773521af5f5daa6646458d7b8a1152621d5"
+    },
+    {
+      "path": "features/save-config-restart/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/save-config-restart/install.sh",
+      "sha256": "a4faa2f53ac15b1422c54d6471ada6beb36a1a7425d11b8ed18e020095ccf37a"
+    },
+    {
+      "path": "features/screws_tilt_adjust/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/screws_tilt_adjust/install.sh",
+      "sha256": "80549caa3c19be0687a68f6aca0ce3d50323d2c9188b4404cebe4d06c881203a"
+    },
+    {
+      "path": "features/secure-auth/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/secure-auth/install.sh",
+      "sha256": "b7c1c61e064de7047fd20c7a6561a998fd17f15cd26235f8f51926d821b06fd7"
+    },
+    {
+      "path": "features/skip-setup/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/skip-setup/install.sh",
+      "sha256": "2b0355655e75f9881bde2b24ff22d373f7157a4a57a9855be1b8aa513910dc54"
+    },
+    {
+      "path": "features/virtual-sdcard-guard/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/virtual-sdcard-guard/install.sh",
+      "sha256": "55435042f2d1b7632fb7ea9d07a170328e55e31c2a0def657f7261003fdadcb6"
+    },
+    {
+      "path": "gimme-the-jamin.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/gimme-the-jamin.sh",
+      "sha256": "a325a8356f4e4dd5573b5bdaf1d6a198bf5295b59a52a563384886a8e6809b16"
+    },
+    {
+      "path": "installer/detect/cartographer.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/detect/cartographer.sh",
+      "sha256": "bd3cf0afe30d56951c4ef88e4564a4a620296fd8d916ae26c8e2729629d6e7ab"
+    },
+    {
+      "path": "installer/detect/features.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/detect/features.sh",
+      "sha256": "55e1a2f0c6c430824f728ceb8513cffc81cd54af03ab7bdeec7a2dfebfefc98e"
+    },
+    {
+      "path": "installer/detect/printer_fw.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/detect/printer_fw.sh",
+      "sha256": "40b26f542f950c3737b35ea06ffc385c69f31c0e97551de19df7b8c9f762d4cf"
+    },
+    {
+      "path": "installer/extras/better-root-safe/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/extras/better-root-safe/install.sh",
+      "sha256": "cb7edab52fb8b0b459625e056b3032386b1a3f9da4153decb2f97f7082c614c6"
+    },
+    {
+      "path": "installer/extras/cartographer-macros/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/extras/cartographer-macros/install.sh",
+      "sha256": "3be20512828862a0e94c932940e7134d0a978ecf6fd13475796ebdf146560b97"
+    },
+    {
+      "path": "installer/extras/cartographer-offset-setup/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/extras/cartographer-offset-setup/install.sh",
+      "sha256": "dad568a9bbfc9d626eb7a3ba3056651c49d20a6b932c29307aa39a3c0e767e8f"
+    },
+    {
+      "path": "installer/extras/fluidd-ui-overlay/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/extras/fluidd-ui-overlay/install.sh",
+      "sha256": "bdc8aa2cdf1401eed18b06e8ea2ae461a918d2cfc488cf3dc38294085ad87c53"
+    },
+    {
+      "path": "installer/extras/global-touch-offsets/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/extras/global-touch-offsets/install.sh",
+      "sha256": "3923c631e0c3ed4bf41ef31f24b46ac8dfd64271a39f5496336a51450ee762ac"
+    },
+    {
+      "path": "installer/extras/kamp-adaptive-purge/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/extras/kamp-adaptive-purge/install.sh",
+      "sha256": "ff601a39d44141eb508013d1a37d8e87dad8b4e41ac1a3741633157cccd5b68b"
+    },
+    {
+      "path": "installer/extras/material-z-offsets/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/extras/material-z-offsets/install.sh",
+      "sha256": "421e960374d42da1b26b4e83f06d922cc65f6861bdd1e3f096350e43cabe9331"
+    },
+    {
+      "path": "installer/extras/nozzle-camera/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/extras/nozzle-camera/install.sh",
+      "sha256": "c399d5b813a7cd94a9715cf66af4df9d6d5d4d4f64127aadc414de11a04ba2dc"
+    },
+    {
+      "path": "installer/extras/nozzle-camera/nozzle-camera.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/extras/nozzle-camera/nozzle-camera.sh",
+      "sha256": "2ea6f8c074c92665a6c02068705a2b57e59602a15bba0563df486a89a1bdda5c"
+    },
+    {
+      "path": "installer/extras/plate-aware-mesh/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/extras/plate-aware-mesh/install.sh",
+      "sha256": "d8a1e2cab6379b1137711d44ddb7f54cd6d5b40d15c44136968fc06487381d79"
+    },
+    {
+      "path": "installer/extras/prtouch-cleanup/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/extras/prtouch-cleanup/install.sh",
+      "sha256": "f5e5a1263c5ebc6484da30cf20c7c66f857bd6f2b03d10c760857fb7e78f94ef"
+    },
+    {
+      "path": "installer/extras/surface-selection-wrapper/install.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/extras/surface-selection-wrapper/install.sh",
+      "sha256": "d20839761a1e4b6f30f4e404efb1e06292b30b8f833e455aecada440d705f749"
+    },
+    {
+      "path": "installer/lib/common.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/lib/common.sh",
+      "sha256": "e466d751e60ab0a90aedd4f352f917f45d9904ef124cf545fd73091cb547a68b"
+    },
+    {
+      "path": "installer/lib/start_print_backups.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/lib/start_print_backups.sh",
+      "sha256": "bd8d634d3a73e5d4571f9cdc12d9b9b6c924abd6cb7514297037eadac6dbdb78"
+    },
+    {
+      "path": "installer/menus/carto_fw.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/menus/carto_fw.sh",
+      "sha256": "4ba80277039463ae3d49b84fa3e310f0cbcc6189c186e1d97173f6477a7b181b"
+    },
+    {
+      "path": "installer/menus/extras.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/menus/extras.sh",
+      "sha256": "9472383311d828051eaa291ef49a383daa2050dc2b997ca353d4f3265a5d0064"
+    },
+    {
+      "path": "installer/menus/factory_reset.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/menus/factory_reset.sh",
+      "sha256": "b03bd1d4130b5fade7be621dcf9d683987d0b1569a924ab687892c3f37535f9f"
+    },
+    {
+      "path": "installer/menus/features.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/menus/features.sh",
+      "sha256": "0d0045f1bf65fca1dcae6abbef43c8f688f2cdfe3ac6f6fde7c9a1a84a87adf6"
+    },
+    {
+      "path": "installer/menus/install_all.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/menus/install_all.sh",
+      "sha256": "9e3497a1adb9d55824292fa041edfcad2d3e479b561367d598ce7d02dde0b811"
+    },
+    {
+      "path": "installer/menus/install_no_carto.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/menus/install_no_carto.sh",
+      "sha256": "538160514e562109085d7699b9f28e9d51aa54e27e976f398b5c108c319f4333"
+    },
+    {
+      "path": "installer/menus/kamp.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/menus/kamp.sh",
+      "sha256": "0998eaee1e5e01b2ccc5f3c3709ef9a341c39048d549916b2d977ed5b2a91ea1"
+    },
+    {
+      "path": "installer/menus/main.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/menus/main.sh",
+      "sha256": "afd2aaf39fe32ccd93cd7fa1aff485cb8eb2fbee937fdc4d1475a934748c13d4"
+    },
+    {
+      "path": "installer/menus/printer_fw.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/menus/printer_fw.sh",
+      "sha256": "d8fb193ef5df590f3d8a5bad8b5febee8aeeb5f74a21f2f2f5b8b644b4cdb286"
+    },
+    {
+      "path": "installer/menus/status.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/menus/status.sh",
+      "sha256": "9995b331a586512f37c446de0ebe706294d143376a1d2aa2b5ef6e676927d88e"
+    },
+    {
+      "path": "installer/menus/update.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/menus/update.sh",
+      "sha256": "23e4b3ff5a0b326727ec50534154fa5baec8972ac64ac37e409b1f7de97377b5"
+    },
+    {
+      "path": "installer/menus/workflows.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/menus/workflows.sh",
+      "sha256": "cd4ff069be5785f3a8fffc6d7d6952bd0b45d000e5879e946511124c07282e4a"
+    },
+    {
+      "path": "installer/migrations/catalog.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/migrations/catalog.sh",
+      "sha256": "0e04aaf75eb3419d69ca9d67d77e4baf5ef8a36652d13662abdd26ff722579c5"
+    },
+    {
+      "path": "installer/scripts/sshpass-expect.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/scripts/sshpass-expect.sh",
+      "sha256": "dfaf56f7573c3a5d6b17b04515aaa9334e6849cc3d036487f8b6b861d4defe1c"
+    },
+    {
+      "path": "no-carto.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/no-carto.sh",
+      "sha256": "ec4d15bb95296763255aed0af233f9044e9712c27a35d778daaedd68eb7d69c1"
+    },
+    {
+      "path": "DEPENDENCY_PRESERVATION.md",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/DEPENDENCY_PRESERVATION.md",
+      "sha256": "73eedba90de57d8036c18629ee996aa3f7f23bf85b3448cb5aada7ca158197bf"
+    },
+    {
+      "path": "FAQ.md",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/FAQ.md",
+      "sha256": "b7e2fb645443e6586f9ff3457ed8e5cbe072e4eb339e5946e2a2ee4f56821b29"
+    },
+    {
+      "path": "INSTALL.md",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/INSTALL.md",
+      "sha256": "3b8ded5f7e3aa17b2cbc404a9f1662f5496566dad931a82d2886d441351b7718"
+    },
+    {
+      "path": "VALIDATION.md",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/VALIDATION.md",
+      "sha256": "57958f406ff4c18019c793929e5d789a413f115cff4d057bad1e83aa4bd7a663"
+    },
+    {
+      "path": "features/save-config-restart/README.md",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/save-config-restart/README.md",
+      "sha256": "a79ead4acb23fddcbed032b8a4f26abb3fbc577ee3dd7dc206500d7e9a09c280"
+    },
+    {
+      "path": "features/save-config-restart/configfile.py",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/save-config-restart/configfile.py",
+      "sha256": "2bdf6997a322bf2fb97295a3912c27cc6972a2100a8735faa9d1346562f2dc64"
+    },
+    {
+      "path": "features/save-config-restart/k2_save_config_restart.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/save-config-restart/k2_save_config_restart.sh",
+      "sha256": "32a3fd16c214d08adf09efd3b2f0f082338269feee5e5a549749f6158ba4fc47"
+    },
+    {
+      "path": "features/save-config-restart/test_save_config_restart.py",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/save-config-restart/test_save_config_restart.py",
+      "sha256": "bdc50b224517c9fa577af07a7eeed42199645c93d45e37ea4ff11db7489614e4"
+    },
+    {
+      "path": "features/virtual-sdcard-guard/README.md",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/virtual-sdcard-guard/README.md",
+      "sha256": "5ab35c83924146aaae03818049c6dde45c9c426a2a76ded483006f06d162a5f0"
+    },
+    {
+      "path": "features/virtual-sdcard-guard/patch_virtual_sdcard.py",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/virtual-sdcard-guard/patch_virtual_sdcard.py",
+      "sha256": "4edb7a32c93f8c8f975892dc2c38a5934addb28f94f3ac65aeff2c9df0be335f"
+    },
+    {
+      "path": "features/virtual-sdcard-guard/test_virtual_sdcard_guard.py",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/features/virtual-sdcard-guard/test_virtual_sdcard_guard.py",
+      "sha256": "ee61a7b5976e981f372d8d7dd08da6fc4aa56a37de69989122eb51ae30441984"
+    },
+    {
+      "path": "installer/extras/nozzle-camera/README.md",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/extras/nozzle-camera/README.md",
+      "sha256": "987c4d09e616c6eb67906aacc84c6952d728343a88fc0798b5be7c3313da5442"
+    },
+    {
+      "path": "installer/extras/nozzle-camera/gcode_shell_command.py",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/extras/nozzle-camera/gcode_shell_command.py",
+      "sha256": "fe1994c491bde91e20be26034c17151828c5ca5e3d296545c356c99a59b876c5"
+    },
+    {
+      "path": "installer/extras/nozzle-camera/nozzle_camera.cfg",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/extras/nozzle-camera/nozzle_camera.cfg",
+      "sha256": "48590c65a70ace9ae9fe88a9b9f35d5abfae4d1169b7784eeb5bbccbd32f67ab"
+    },
+    {
+      "path": "installer/extras/nozzle-camera/test_nozzle_camera.py",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/extras/nozzle-camera/test_nozzle_camera.py",
+      "sha256": "d8c5a501bdd56a59915a3330f5ee749b7dd4b17fcb64639ab1540a69189bbfbf"
+    },
+    {
+      "path": "installer/extras/plate-aware-mesh/README.md",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/extras/plate-aware-mesh/README.md",
+      "sha256": "b704b20e4c2e4da2a8f2f1c7d74ac463dc3e7c81df8ce14bf33c7e607a6094b0"
+    },
+    {
+      "path": "installer/extras/plate-aware-mesh/plate_aware_mesh.cfg",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/installer/extras/plate-aware-mesh/plate_aware_mesh.cfg",
+      "sha256": "9d34f9ba14e7446ba7f2b80779ffb0553296ccf76026e5da65c752fe08c92c9f"
+    },
+    {
+      "path": "scripts/firmware_restart.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/scripts/firmware_restart.sh",
+      "sha256": "f419a8f0937b266f4c8826261f896626b0459b094c618936ff7e838b4c438796"
+    },
+    {
+      "path": "scripts/klippy_code_restart.sh",
+      "url": "https://raw.githubusercontent.com/Rcpilot33/k2-improvements/547d63143a76ef632b253676369ead0c0c80b437/scripts/klippy_code_restart.sh",
+      "sha256": "a33f6a79edd0ce6540fc718c9bbd3251cbc4d7927e00fc3196bd43b89385647b"
+    }
+  ],
+  "scope": "Public sources as data only; no installer executed"
+}

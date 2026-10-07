@@ -1,0 +1,82 @@
+ERONDIEL FORK — INITIAL PINNED COMPARISON
+2026-10-07, America/Phoenix
+Selected baseline remains gmanrally/k2-improvements
+382ee07a65d2b44adab85a8ef11825655bc70f02.
+Research candidate erondiel/k2-improvements
+9cf0dfdf90dc9c53566e5cc2a0d5a86f74ae45b7 (commit 2026-05-08).
+Selected public sources downloaded, hashed and read; nothing executed on printer.
+This is a targeted initial comparison, not a complete installer audit.
+
+WHAT IT ADDS
+Its README documents a feature-selection menu, firmware routing, install-state
+checks and extras for plate models, mount offsets and Cartographer buttons.
+It reports testing on a reset K2 Plus 1.1.5.2 with V4, not this 1.1.6.1 / CFS 1.4.2
+pair. Unrecognized firmware gets a path-choice prompt rather than demonstrated
+version-specific compatibility. Menu essentials includes Cartographer, which is
+not yet installed here. A selectable menu can help staging; that alone does not
+settle compatibility or rollback.
+
+STOCK-PROBE STARTUP DIFFERENCE
+Pinned erondiel features/macros/start_print/start_print.cfg emits:
+CARTOGRAPHER_SCAN_MODEL LOAD={SURFACE}
+CARTOGRAPHER_TOUCH_MODEL LOAD={SURFACE}
+before its Cartographer-versus-stock mesh condition. Its no-carto.sh installs this
+same START_PRINT without installing Cartographer. Thus the shipped path would issue
+Cartographer-only commands on a stock-probe machine. This is a concrete integration
+issue requiring adaptation before using that stock-probe path, not a finding that
+its entire feature set is bad. No physical or runtime print test was performed.
+
+MESH/THERMAL/CFS DIFFERENCES
+Erondiel's stock START_PRINT branch invokes MESH_IF_NEEDED then explicitly loads
+the temperature-named profile. Gmanrally's current stock path instead performs a
+fresh mesh. That is a real behavioral choice, not identical packaging. Resolve the
+mesh utility's creation/cleaning/thermal behavior before selecting saved reuse.
+Erondiel's overrides contain forced_leveling=false and 19x19 count but not the
+selected gmanrally revision's active PAUSE/RESUME guards or chamber 60->80 cap edit.
+This avoids those particular override changes; it does not prove all CFS behavior
+compatible because startup/preparation changes still apply.
+Erondiel M191 uses a 105 C bed-assist target when the bed target is <=99, sets fan2,
+waits indefinitely and has S0 turn off all heaters. Its new START_PRINT does not
+explicitly restore BED_TEMP immediately after that M191 before probe operations.
+That differs from the selected continuation's stock-probe thermal restoration and
+needs product-profile review. Do not copy this M191 merely to get a menu installer.
+
+OTHER NO-CARTO DIFFERENCES
+Adds abort_homing: a webhook behind Fluidd's force-stop-homing button. Its installer
+patches webhooks.py at the expected root-home Klipper path. This is a useful feature
+candidate, but requires the actual path/backend and error-stop behavior verified.
+Unlike the pinned gmanrally no-carto script, this legacy no-carto script does not
+call webcam-fix or resonance-tester. No nozzle-cam call was found in it.
+Feature README lists, menu installation and the legacy no-carto entry point must
+be assessed separately; they do not install an identical set.
+
+MOTOR-STATE RESEARCH CLUE
+The motor-state-guard README discusses retained motor state after host-only
+restarts and reports reverse homing on 1.1.5.2 with V4. The proposed guard is
+explicitly UNTESTED and excluded from menu essentials. It wraps G28 and uses a
+/tmp-backed marker via save_variables; it blocks uncertain-state homing rather
+than repairing the closed motor wrapper. Conflicts with existing save_variables
+or G28 wrappers need resolution.
+Our failed experiment's traceback was motor_control_wrapper.set_motor_pin with
+'No active exception to reraise'. Shared subsystem/restart context makes this a
+useful lead. It does NOT establish the same bug, reverse-homing behavior on this
+printer, or that installing the guard fixes the observed exception.
+The printer was restored to stock and no homing was commanded in that experiment.
+No new guard, controller reset or power-cycle was performed for this comparison.
+
+DECISION
+Keep the pinned gmanrally continuation as baseline for now. Erondiel offers useful
+installer ergonomics and additional feature ideas, but this pinned stock-probe
+START_PRINT issue and firmware scope do not justify an automatic switch. Review
+specific portable fixes/features by dependencies and outcomes; do not stack its
+bootstrap over another installation. A later baseline change requires an explicit
+reason and one complete reviewed installation/rollback path.
+Complete no-carto pre-install backup/default/CFS/startup review remains the next
+installation preparation, rather than another unrelated custom module.
+
+EVIDENCE
+source-provenance.json records exact source URLs and SHA256 hashes.
+Four local diffs cover no-carto, overrides, M191 and START_PRINT.
+Primary repository: https://github.com/erondiel/k2-improvements
+All pinned file URLs begin:
+https://github.com/erondiel/k2-improvements/blob/9cf0dfdf90dc9c53566e5cc2a0d5a86f74ae45b7/

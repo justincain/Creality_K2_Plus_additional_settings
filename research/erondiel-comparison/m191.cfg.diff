@@ -1,0 +1,116 @@
+--- gmanrally/features/macros/m191/m191.cfg
++++ erondiel/features/macros/m191/m191.cfg
+@@ -3,7 +3,8 @@
+ # to make changes, copy this macro to the overrides.cfg in the custom/ directory
+ 
+ [gcode_macro M191]
+-description: Set and wait for chamber temperature (high-temp carto jobs: deferred soak)
++#TODO: should this leverage the existing M141?
++description: Set and wait for chamber temperature, with intelligent bed assist
+ gcode:
+     SAVE_GCODE_STATE NAME=M191
+     # Parameters
+@@ -13,81 +14,30 @@
+         TURN_OFF_HEATERS
+         M107
+     {% else %}
+-        # Runout sensor OFF for the soak: the slicer emits this M191 BEFORE START_PRINT,
+-        # so START_PRINT's own sensor guard hasn't armed yet — a marginal sensor blipping
+-        # during a motionless 30-45min chamber soak queues a silent "ghost pause" behind
+-        # the wait (AC9E 2026-08-11 23:37/23:46, two pauses in one soak). START_PRINT
+-        # re-arms the sensor at handoff, exactly as before; nothing extrudes before that.
+-        {% if 'filament_switch_sensor filament_sensor' in printer %}
+-            SET_FILAMENT_SENSOR SENSOR=filament_sensor ENABLE=0
++        M117 Heating chamber
++        {% if S > 35.0 %}
++            RESPOND MSG="The chamber heater alone can not reach {S}c, using bed assist ..."
++            # bed needs to raise to near the nozzle
++            {% if "xyz" not in printer.toolhead.homed_axes %}
++              G28
++            {% endif %}
++            G1 Z5 F600
++            {% if printer.heater_bed.target > 99.0 %}
++              RESPOND MSG="Bed target temp already high enough, not changing ..."
++            {% else %}
++              RESPOND MSG="Bed target temp not high enough, setting to 105c ..."
++              SET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=105
++            {% endif %}
++            SET_PIN PIN=fan2 VALUE=153
+         {% endif %}
+-        {% set preprobed = printer["gcode_macro _PROBE_STATE"].preprobed|int %}
+-        {% set hightemp_carto = S >= 55.0 and printer.cartographer is defined %}
++        # turn on the fan to help
++        SET_TEMPERATURE_FAN_TARGET TEMPERATURE_FAN=chamber_fan TARGET={S}
++        # Set chamber temperature
++        SET_HEATER_TEMPERATURE HEATER=chamber_heater TARGET={S}
+ 
+-        {% if hightemp_carto and preprobed == 0 %}
+-            # --------------------------------------------------------------
+-            # DEFERRED SOAK (first M191 call — the slicer emits this before
+-            # START_PRINT): start the chamber heating and RETURN WITHOUT
+-            # WAITING. The V4 cartographer cannot probe after a full soak
+-            # (touch fails >~85c coil, scan >~88c — measured 2026-07-10),
+-            # so START_PRINT will run the full probe suite at the print's
+-            # bed temp while the chamber is still warming, then call M191
+-            # again for the actual blocking soak.
+-            # --------------------------------------------------------------
+-            M117 Chamber heating (soak deferred until after probing)
+-            RESPOND MSG="High-temp job: chamber heating to {S}c started - soak deferred until probing is done"
+-            # Exhaust sits ABOVE the chamber target: temperature_fan vents when
+-            # temp exceeds its target, so target==S would bleed heat at exactly
+-            # the operating point and fight the heater. S+5 = overshoot guard
+-            # only (matches the soak wait's MAXIMUM), clamped to the fan's 80c.
+-            SET_TEMPERATURE_FAN_TARGET TEMPERATURE_FAN=chamber_fan TARGET={[S + 5, 80]|min}
+-            # PTC AIRFLOW INTERLOCK (found 2026-07-12 on EA02): Creality's
+-            # firmware cuts PTC power unless its airflow fan (fan2) is driven.
+-            # Without this line the deferred "heating head start" does nothing
+-            # until the blocking M191 finally starts fan2 after probing.
+-            SET_PIN PIN=fan2 VALUE=153
+-            SET_HEATER_TEMPERATURE HEATER=chamber_heater TARGET={S}
+-        {% else %}
+-            M117 Heating chamber
+-            {% if S > 35.0 %}
+-                RESPOND MSG="The chamber heater alone can not reach {S}c, using bed assist ..."
+-                # bed needs to raise to near the nozzle
+-                {% if "xyz" not in printer.toolhead.homed_axes %}
+-                  G28
+-                {% endif %}
+-                # RELIABILITY: the K2's G28 macro can return without all axes
+-                # homed (transient RS485 stall-report loss). Re-issue once.
+-                {% if "xyz" not in printer.toolhead.homed_axes %}
+-                  RESPOND MSG="Homing incomplete after G28 - retrying"
+-                  G28
+-                {% endif %}
+-                G1 Z5 F600
+-                # Bed superheat during the soak: 120c (K2 Plus bed spec max)
+-                # adds ~100W of chamber input vs 105c and measurably raises
+-                # the chamber ceiling. Only applied when the bed is already
+-                # targeted >=115c (e.g. PA6-CF at 120) — for cooler-bed
+-                # materials the cool-back wait would cost more than the
+-                # superheat saves.
+-                {% if printer.heater_bed.target >= 115.0 and printer.heater_bed.target < 120.0 %}
+-                  RESPOND MSG="Bed superheat for chamber soak: setting bed to 120c ..."
+-                  SET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=120
+-                {% elif printer.heater_bed.target < 115.0 and printer.heater_bed.target > 0 %}
+-                  RESPOND MSG="Bed at {printer.heater_bed.target}c for this material - no superheat (cool-back would cost more than it saves)"
+-                {% elif printer.heater_bed.target == 0 %}
+-                  RESPOND MSG="Bed superheat for chamber soak: setting bed to 120c ..."
+-                  SET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=120
+-                {% endif %}
+-                SET_PIN PIN=fan2 VALUE=153
+-            {% endif %}
+-            # Exhaust as overshoot guard only - see comment in the deferred path.
+-            SET_TEMPERATURE_FAN_TARGET TEMPERATURE_FAN=chamber_fan TARGET={[S + 5, 80]|min}
+-            # Set chamber temperature
+-            SET_HEATER_TEMPERATURE HEATER=chamber_heater TARGET={S}
++        # Wait indefinitely for temperature
++        TEMPERATURE_WAIT SENSOR="temperature_sensor chamber_temp"  MINIMUM={S} MAXIMUM={S+5}
+ 
+-            # Wait indefinitely for temperature
+-            TEMPERATURE_WAIT SENSOR="temperature_sensor chamber_temp"  MINIMUM={S} MAXIMUM={S+5}
+-
+-            RESPOND MSG="Chamber temperature {S}c reached ..."
+-        {% endif %}
++        RESPOND MSG="Chamber temperature {S}c reached ..."
+     {% endif %}
+     RESTORE_GCODE_STATE NAME=M191

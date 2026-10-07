@@ -1,0 +1,112 @@
+NO-CARTO INSTALLATION — SCOPE AND ACTUAL OPEN QUESTIONS
+2026-10-07, America/Phoenix
+Pinned gmanrally baseline: 382ee07a65d2b44adab85a8ef11825655bc70f02.
+Inspection only; no upstream installer executed in this pass.
+
+RECOMMENDATION
+Treat the pinned no-carto bundle as the candidate first software installation,
+including its useful additional features. Do not recreate the entire package as
+unrelated custom modules. Prerequisites and a complete rollback set must be prepared
+before executing it. Explain any deviations from the package explicitly.
+The failed custom profile-bed experiment is not evidence that no-carto fails.
+The separately reviewed Cartographer core replacements are NOT installed by this
+script and are NOT a reason to reject the no-carto path.
+
+EXACT FEATURE CALLS
+better-init: service-management changes
+skip-setup: startup self-test/screen settings and disable stock timelapse
+moonraker: API/server installation and associated upload/storage changes
+fluidd: UI installation with custom Creality camera support
+screws_tilt_adjust: manual bed screw adjustment support
+macros/bed_mesh: mesh/profile utilities
+macros/m191: chamber-wait/heating macro
+macros/start_print: replacement print-start workflow
+macros/overrides: forced_leveling=false, bed_mesh probe_count=19,19,
+  active PAUSE/RESUME target guard and chamber product cap 60->80
+webcam-fix: in-place chamber camera FPS setting change 15->30 when matched
+resonance-tester: resonance calibration module and configuration
+
+NOT INSTALLED BY THIS SCRIPT
+Cartographer feature call is commented.
+KAMP feature call is commented.
+Nozzle-cam feature is not called; it requires its separate installation/review.
+Other README features are not necessarily installed just because listed there.
+Stock-probe START_PRINT performs a fresh mesh; saved reuse/adaptive meshing is not
+automatically delivered by running this script. 19x19 is 361 points versus stock
+9x9's 81, so density/default timing must be an intentional selection.
+
+SPECIFIC QUESTIONS, NOT BLANKET REJECTIONS
+1. README documents tested firmware 1.1.5.5; actual pair is 1.1.6.1 + CFS 1.4.2.
+   Service/parser/core interface differences require targeted compatibility checks.
+2. Active PAUSE/RESUME bodies differ from stock CFS external-helper sequence.
+   Understand compiled recovery paths and preserve required lifecycle outcomes.
+   A rename to native Klipper handlers alone does not retain the earlier macro body.
+3. Defaults change mesh density and forced-leveling, chamber cap, timelapse/self-test
+   settings and camera FPS. They have purposes; choose them explicitly against
+   startup goals, thermal evidence, camera behavior and user preferences.
+   The 80 C cap remains a candidate, not an assumed exclusion or a selected target.
+4. Bootstrap includes Entware and root-home/link changes; the new Moonraker can
+   migrate its persistent database. Freeze actual dependency revisions/assets and
+   back up existing DB/UI/environment/service/link state before replacement.
+   Stage One archive does not provide complete Moonraker DB/UI rollback coverage.
+5. Multiple installers restart Klipper. The recent stock motor_control ready-callback
+   shutdown warrants startup diagnosis/verification before treating service restart
+   as reliably settled. Do not attribute that error to upstream without evidence.
+
+INITIAL BUNDLE AND LATER ACCEPTANCE
+First stage now includes mesh/startup, chamber-heating workflow, Fluidd/chamber
+camera and other no-carto bundle features. Nozzle-camera integration is a separately
+reviewed addition in this stage, retaining ten-minute shutoff and CFS/AI coexistence.
+The bundle may need several service/config changes as one dependency unit; slow
+rollout means a controlled installation plus validation, not pretending those
+features are independent when the package depends on them.
+Do not run heating/motion calibration tools merely because they were installed.
+Validate PCTG startup, representative first-layer coverage, CFS lifecycle and
+successful completion before handing the changed setup a long production print.
+V3 Cartographer integration follows its arrival and its own reviewed prerequisites.
+
+NEXT PRE-INSTALLATION DELIVERABLE
+Record exact installer revision/assets/dependencies, complete affected-state backup,
+concrete default choices and any necessary corrections, plus a rollback procedure.
+Then install that known bundle in a reserved idle window. No new custom temperature
+helper or alternate overlapping installer is proposed as a substitute.
+
+README FEATURE COVERAGE — USER-SUPPLIED JACOB10383 LIST
+The source is an offering list; actual invocation is verified against the selected
+gmanrally revision rather than switching packages.
+
+Feature                         Installation path / decision
+Axis twist compensation         Separate optional feature, not called by no-carto.
+                                Replaces probe.py and adds its own compensation
+                                module. Review stock existing object ownership and
+                                calibration benefit; not automatically wrong/right.
+Better init                     Called by no-carto; service PID/control integration.
+Better root                     Bootstrap prerequisite; migrates home and creates
+                                expected links. Not a no-carto feature call itself.
+Entware                         Bootstrap dependency installation.
+Updated Moonraker               Called by no-carto; persistent-state backup required.
+Updated Fluidd                  Called by no-carto; original asset backup required.
+SCREWS_TILT_CALCULATE            Called by no-carto; installing tool is separate
+                                from performing its physical calibration.
+MESH_IF_NEEDED utilities         Called by no-carto; existing-profile branch is not
+                                proof of automatic loading/reuse.
+START_PRINT                     Called by no-carto; stock-probe fresh-mesh workflow.
+M191                            Called by no-carto; chamber wait/heating workflow.
+Cartographer                    Commented out in no-carto; later V3 arrival stage.
+Obico                           Separate feature listed WIP; not called by no-carto.
+Bed aluminum-tape shimming       Guide/physical work, not an installer feature call.
+
+Additional no-carto calls not emphasized in the supplied README list: setup/
+timelapse tweaks, macro overrides, webcam FPS fix and resonance testing tools.
+The selected continuation additionally offers nozzle-camera streaming separately.
+Nozzle-camera shutoff remains required. KAMP is commented out in no-carto.
+
+No feature is rejected solely because it is a replacement, optional or absent
+from this installer. Initial scope should include the actual no-carto dependency
+unit and chosen camera addition; optional physical/calibration/cloud features
+need their own concrete purpose and acceptance.
+
+Installer-specific compatibility concerns remain the actual firmware pair, active
+CFS pause/resume overrides, selected defaults and complete affected-state rollback.
+The Cartographer-core findings apply to its later feature, not no-carto. The custom
+experiment's failure is not proof that this installer is incompatible.

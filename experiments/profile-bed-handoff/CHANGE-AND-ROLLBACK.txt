@@ -1,0 +1,71 @@
+UPGRADE 01 — PROFILE BED TARGET FOR STOCK EARLY PREPARATION
+Installation attempted and then rolled back 2026-10-07, America/Phoenix.
+K2 Plus firmware 1.1.6.1 / CFS 1.4.2. Candidate is NOT currently deployed.
+Selected upgrade baseline remains gmanrally/k2-improvements revision
+382ee07a65d2b44adab85a8ef11825655bc70f02. This is a targeted machine adaptation,
+not installation of its broad no-carto package or a switch to another installer.
+
+Problem: virtual_sdcard runs BED_MESH_CALIBRATE_START_PRINT before reading the
+G-code header. With heaters initially off it supplies no bed target, so the stock
+macro uses custom_macro.default_bed_temp=50 C. A higher PCTG profile target can be
+read afterward, meaning calibration did not occur at the requested bed temperature.
+
+Change: new k2_profile_bed.py wraps only that early-preparation command. It reads
+at most 256 KiB of the named G-code header and passes START_PRINT's BED_TEMP into
+the existing registered handler. Explicit preparation BED_TEMP remains authoritative.
+No header temperature retains the existing stock fallback. Invalid temperatures or
+unreadable/out-of-root files abort before calling preparation. Values are checked
+against the existing published 120 C bed ceiling. Lower than the stock macro's
+50 C default retains its existing minimum behavior; this change does not rewrite
+that policy. No extra mesh or forced-leveling change is introduced.
+
+Files changed on printer:
+/usr/share/klipper/klippy/extras/k2_profile_bed.py — added
+/mnt/UDISK/printer_data/config/printer.cfg — added [k2_profile_bed] before autosave
+Klipper restarted once while idle with heater targets zero.
+Stock macro and printer_params file hashes remained equal to the pre-upgrade values.
+Klipper returned ready, module/status and diagnostic command were registered,
+virtual SD was inactive and heater targets stayed zero.
+
+This is profile-consistent stock leveling, not adaptive-mesh implementation or a
+verified startup speed increase. Mesh remains stock 9x9; core, probe compensation,
+CFS macros, UI/cameras, heater control policy and temperature caps were not changed.
+Nine local tests passed, including invalid-temperature abort, missing-file abort,
+filename quoting/stock command reparsing, explicit target priority and fallback.
+The read-only K2_PROFILE_BED_CHECK attempt was rejected because Klipper had
+transitioned to shutdown. No successful live command test is claimed.
+Actual early-preparation handoff and physical print quality still require the
+PCTG Benchy test. Do not call the upgrade operationally validated before that test.
+
+ROLLBACK
+The dated Upgrade-01 folder contains before-config.tar.gz, backup-record.json and
+this exact module source. Archive was streamed to the Mac, checked readable and
+hashed; modes, ownership and symlink metadata are retained. This is not a tested
+restoration or complete controller firmware backup.
+When idle, restore the archived printer.cfg to its original path preserving its
+mode/owner; remove only the added k2_profile_bed.py and any generated cache for
+that module; restart Klipper and verify ready with the original include/config
+chain. Do not restore unrelated old repository configs over the live printer.
+If subsequent changes exist, review the current diff before restoring this snapshot.
+No CFS firmware backup or downgrade is provided by this archive.
+
+REPOSITORY ROLE
+The user's Creality_K2_Plus_additional_settings repo tracks reviewed changes.
+Its existing root configurations and additional_settings.cfg are historical
+references, not the current printer baseline. They were not deployed by this work.
+In particular, their manual Z/skew macros and nozzle-camera power macros were not
+activated. Add this upgrade under a separate upgrades directory.
+
+ROLLBACK EVENT
+After a transient ready API response, startup raised RuntimeError: No active
+exception to reraise in compiled motor_control_wrapper.Motor_Control.set_motor_pin,
+reported as an internal ready-callback error. Root cause is not yet established;
+the traceback did not name the new module. The entire experiment was rolled back.
+Rollback initially halted on a configuration hash mismatch. Diff showed only the
+added feature and stock autosave whitespace normalization, not altered settings.
+After review, the verified original printer.cfg was restored and the added module
+and its cache were removed. Stock readiness was confirmed through ten samples over 30 seconds after rollback.
+No heating, homing, mesh operation, filament operation or print was commanded.
+This custom integration was not the upstream no-carto installer. The distinction
+needs to be explicit before any later adoption. Do not deploy this candidate
+merely because its nine offline tests passed.

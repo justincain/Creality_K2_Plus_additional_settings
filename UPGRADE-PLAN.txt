@@ -1,0 +1,65 @@
+K2 PLUS — ACTIVE UPGRADE PLAN
+Updated 2026-10-07, America/Phoenix
+
+DECISION
+User selected Rcpilot33/k2-improvements, replacing the former gmanrally baseline.
+Pinned source: 547d63143a76ef632b253676369ead0c0c80b437.
+Reason: the user selected its complete stock-probe installation and later V3
+conversion; it supplies a resumable stock installer, guarded host/firmware restart
+and K2 motor-readiness checks. Do not stack another fork's installer.
+Try current printer firmware 1.1.6.1 + CFS 1.4.2 first. Exact pair remains
+unvalidated; documented validated printer versions are 1.1.3.13, 1.1.5.2, 1.1.5.5.
+Downgrade remains a separate fallback requiring a verified image and procedure.
+
+CURRENT STATE
+The custom profile-bed experiment was removed and stock configuration restored.
+Printer idle, heater targets zero, K2 motor_ready true. No test print has run.
+Backup is in progress before the authorized standard Creality factory reset.
+Creality Print material/process profiles are stored on the Mac, separately.
+
+ORDER
+1. Fresh backup of printer config/calibrations, Moonraker database, affected host
+   software/services, and stored print files. Verify archives and checksums.
+2. Standard Creality wipe.sock reset. No broad third-party cleanup is currently
+   justified: Entware and relocated root are absent. Reset is already authorized.
+3. User completes stock touchscreen setup, cutter/input-shaping calibrations,
+   network and root enablement. Re-establish SSH only with actual access info.
+4. Pinned upstream bootstrap components, then the pinned menu's stock-probe /
+   no-Cartographer installer. Its menu path also includes virtual-sdcard-guard,
+   which the root no-carto.sh omits. This is the selected complete installation,
+   not a custom partial mesh patch. Record every component and dependency.
+5. Verify loaded configuration, CFS handlers, service health and K2 motor_ready.
+   Installation failures or restart errors block motion and printing. Use the
+   upstream protected host/firmware restart, never host-only restart before G28.
+6. Integrate chamber and stock nozzle-camera feeds in Fluidd. Keep the nozzle's
+   600-second shutoff. Cameras remain off during backup/preparation.
+7. Complete package manual calibration and a Benchy sliced with the user's tuned
+   3D-Fuel Pro PCTG profile. Disable Creality Print's Print Calibration option.
+   Check first layer, CFS lifecycle, quality, completion and heater shutdown.
+8. Release the user's long print only after test success and file/profile checks.
+9. Add V3 right-angle Cartographer after arrival and a separate mounting/wiring
+   and migration review. Additional cameras and CFS enclosure mods are later.
+
+EXPECTED STOCK MESH AND HEATING BEHAVIOR
+This pinned stock START_PRINT reuses and explicitly loads compatible temperature-
+based profiles. It does not automatically provide a fresh adaptive stock mesh.
+Default new meshes are 19x19 with a 5-minute mesh soak; default print heat soak
+is zero. Old 9x9 meshes are not assumed compatible. Verify defaults after install.
+M191 adds configurable bed-assisted chamber heating; verify actual fan mapping,
+bed restoration, temperatures and timing before claiming faster startup.
+The 80 C chamber-cap proposal remains a candidate requiring hardware/thermal
+qualification. It is neither rejected nor silently adopted. Published limits
+remain 350 C nozzle / 120 C bed / 60 C chamber unless separately qualified.
+
+PRESERVATION AND RECOVERY
+Preserve CFS load/unload, cutting, changes, purge, pause/resume, cancellation and
+end behavior. Source review does not establish live compatibility on this pair.
+Verified file archives are not a tested restoration, complete controller image
+or CFS firmware backup. Restore selected reviewed files only to matching firmware.
+Factory reset can leave modified system files; it is not complete uninstall.
+Keep backups private under /Users/jcain/AIFolders. Local repo root configs are
+historical references, not live deployment inputs. Local commits and snapshot tags are authorized; no push is authorized.
+
+PRINT-STEP INPUTS
+Bed clear, CFS slot, tuned PCTG Benchy file and long-print file are deferred until
+printing. Do not use factory PLA Benchy G-code by changing temperatures alone.

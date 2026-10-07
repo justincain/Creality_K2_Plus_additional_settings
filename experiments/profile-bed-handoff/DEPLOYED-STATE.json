@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-07",
+  "firmware": "1.1.6.1",
+  "cfs_firmware": "1.4.2",
+  "klipper": "ready through 10 samples over 30 seconds after rollback",
+  "stock_macro_sha256": "e0227cf9d1569e4b8b4519a1b6f3523365aee2cb786dc710ea7ae887e9f5d73a",
+  "stock_printer_params_sha256": "4b930317a80cbe559e861f2526ab7e8ecdc789973f0eb6676b4e50fe5fc93bb5",
+  "installed_config_sha256": "329eb5009c1e4396450fbf63174eeed54000cf5344e0d320ebb4c1aa35d053a8",
+  "physical_print_validation": "pending",
+  "adaptive_mesh": "not installed",
+  "deployment": "rolled_back",
+  "live_file_check": "rejected while printer shutdown",
+  "startup_error": "motor_control_wrapper.set_motor_pin: No active exception to reraise",
+  "installed_module_sha256": "3365433c05da3634e18cfd2d5c350a9941292ea4d2ef65cfd80b10604aae8a73",
+  "module_currently_present": false,
+  "recovery_verified": true
+}
