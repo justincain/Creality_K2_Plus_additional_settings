@@ -1,0 +1,26 @@
+{
+  "date": "2026-10-07",
+  "source": "Existing local Creality Print 7.3 user presets; user reports manufacturer K2 Plus profile with personal tuning",
+  "nozzle_mm": 0.4,
+  "pa_enabled": true,
+  "pressure_advance": 0.105,
+  "nozzle_c": 260,
+  "first_layer_bed_c": 85,
+  "subsequent_bed_c": 80,
+  "chamber_c": 45,
+  "flow_ratio": 0.98,
+  "volumetric_limit_mm3_s": 11,
+  "files": [
+    {
+      "file": "filament.json",
+      "sha256": "d11a18f4e2f2091b49df581730dde214ec5014d66999e2d533a186dbf6b33e31",
+      "inherits": "Generic PCTG @Creality K2 Plus 0.4 nozzle"
+    },
+    {
+      "file": "process.json",
+      "sha256": "dcdaf04245764aa761132e9cc7423e22693c099955b895f1570df93b03a07115",
+      "inherits": "0.20mm Standard @Creality K2 Plus 0.4 nozzle"
+    }
+  ],
+  "limitations": "User preset overrides refer to inherited Creality system profiles; not standalone merged exports. Generated test G-code and applied PA have not yet been verified. No live slicer or printer settings changed."
+}

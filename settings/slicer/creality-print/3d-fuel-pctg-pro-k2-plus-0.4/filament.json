@@ -1,0 +1,89 @@
+{
+    "base_id": "GFSA04",
+    "chamber_temperature": [
+        "45"
+    ],
+    "enable_pressure_advance": [
+        "1"
+    ],
+    "filament_adhesiveness_category": [
+        "300"
+    ],
+    "filament_cost": [
+        "29.95"
+    ],
+    "filament_flow_ratio": [
+        "0.98"
+    ],
+    "filament_max_volumetric_speed": [
+        "11"
+    ],
+    "filament_notes": [
+        "John Began Editing on 3/27/26 @ 2:47\n- New \"PCTG Pro\" Naming Structure\n\nUpdated on 3/29/26 @ 3:15pm\n- PA: 0.152 -> 0.125\n- Retraction length: 0.04 -> 0.02mm\n\nUpdated on 4/2/26 @ 5:13pm\n- Retraction Length: 0.2 -> 0.4mm\n- Minimum print speed: 20 -> 15mm/s\n\nUpdated 3/26/26 @ 6:52pm\n- Volume: 8 -> 14 mm^3/s\n- Chamber temp: 40 -> 45C\n\nUpdated 4/3/26 @ 11:23am\n- Cooling overhang threshold: 10% -> 95%\n\nUpdated 4/9/26 @ \n- PA: 0.125 -> 0.105\n\nUpdated 4/29/26 @ 8:57pm\n- Chamber: 40 -> 45C\n- Max volumetric: 12 -> 11 mm^3/s\n\nUpdated 5/1/26 @ 10:21am\n- Min layer time: 15 -> 18s\n\nUpdated 5/3/26 @ 12:49pm\n- Hotend temp: 265 -> 260C\n- Retract before wipe: 0 -> 100%"
+    ],
+    "filament_retract_when_changing_layer": [
+        "1"
+    ],
+    "filament_retraction_length": [
+        "0.4"
+    ],
+    "filament_settings_id": [
+        "3D-Fuel PCTG Pro @Creality K2 Plus 0.4 nozzle"
+    ],
+    "filament_vendor": [
+        "3D-Fuel"
+    ],
+    "filament_wipe": [
+        "1"
+    ],
+    "filament_wipe_distance": [
+        "2"
+    ],
+    "from": "User",
+    "hot_plate_temp": [
+        "80"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "85"
+    ],
+    "inherits": "Generic PCTG @Creality K2 Plus 0.4 nozzle",
+    "is_custom_defined": "0",
+    "name": "3D-Fuel PCTG Pro @Creality K2 Plus 0.4 nozzle",
+    "nozzle_temperature": [
+        "260"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "260"
+    ],
+    "nozzle_temperature_range_high": [
+        "280"
+    ],
+    "nozzle_temperature_range_low": [
+        "260"
+    ],
+    "overhang_fan_threshold": [
+        "95%"
+    ],
+    "pressure_advance": [
+        "0.105"
+    ],
+    "required_nozzle_HRC": [
+        "3"
+    ],
+    "slow_down_layer_time": [
+        "18"
+    ],
+    "slow_down_min_speed": [
+        "15"
+    ],
+    "temperature_vitrification": [
+        "84"
+    ],
+    "textured_plate_temp": [
+        "80"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "85"
+    ],
+    "version": "25.3.14.19"
+}
