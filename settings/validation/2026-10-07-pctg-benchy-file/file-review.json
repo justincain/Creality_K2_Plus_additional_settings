@@ -1,0 +1,30 @@
+{
+  "source_file": "Unbenannt.stl_PCTG_1h7m21s.gcode",
+  "checked_file": "Unbenannt_PCTG_Rcpilot_checked.gcode",
+  "source_sha256": "3a0e6dadacaff873d67aa81da8410c176bac1ba3ef71ba79fa608e8a94dfc400",
+  "checked_sha256": "2f2109b7343af4ace185f09b242e5590b7926457fefe71db1decd34854ff68bf",
+  "changed_executable_lines": [
+    [
+      352,
+      "START_PRINT EXTRUDER_TEMP=260 BED_TEMP=85",
+      "START_PRINT EXTRUDER_TEMP=260 BED_TEMP=85 CHAMBER_TEMP=45 MATERIAL=PCTG"
+    ]
+  ],
+  "temperatures": {
+    "print_nozzle": 260,
+    "CFS_purge_nozzle": 280,
+    "first_layer_bed": 85,
+    "subsequent_bed": 80,
+    "chamber": 45
+  },
+  "PA": 0.105,
+  "flow_ratio": 0.98,
+  "max_volumetric_speed": 11,
+  "logical_tool": 0,
+  "physical_CFS_slot": "pending user confirmation",
+  "print_started": false,
+  "reason": "Uploaded G-code was sliced with stock machine preset and omitted chamber/material. Corrected one executable START_PRINT line in a separate uploaded copy; original preserved.",
+  "geometry": "Benchy confirmed from embedded preview",
+  "CFS_commands": "All load/cut/purge/tool-selection commands unchanged",
+  "runout_configuration": "No manual sensor changes"
+}
