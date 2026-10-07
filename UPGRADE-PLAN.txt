@@ -12,10 +12,18 @@ unvalidated; documented validated printer versions are 1.1.3.13, 1.1.5.2, 1.1.5.
 Downgrade remains a separate fallback requiring a verified image and procedure.
 
 CURRENT STATE
-The custom profile-bed experiment was removed and stock configuration restored.
-Printer idle, heater targets zero, K2 motor_ready true. No test print has run.
-Backup is in progress before the authorized standard Creality factory reset.
-Creality Print material/process profiles are stored on the Mac, separately.
+Verified backups, standard factory reset and touchscreen calibration complete.
+Pinned Rcpilot stock-probe core and nozzle-camera extra installed. Protected
+restart recovered a transient MCU/touchscreen exception; ready and motor-ready
+verified afterward. Chamber WebRTC entry registered; nozzle MJPEG appears after
+NOZZLE_CAM_ON. Nozzle image is poor; user deferred inspection/replacement.
+Ten-minute nozzle shutoff retained. Camera off for physical calibration.
+Warm calibration is underway at bed 85 C / chamber 45 C, using the package's
+105 C bed assist. Factory power-sharing protection remains intact. Fresh 19x19
+default and temperature-specific PCTG profiles remain pending until saved and
+restart verified. No Benchy or long print has run; CFS lifecycle not tested.
+Separate Rcpilot machine preset added to Creality Print 7.3; active selection and
+sliced-G-code verification pending. Tuned material/process profiles unchanged.
 
 ORDER
 1. Fresh backup of printer config/calibrations, Moonraker database, affected host

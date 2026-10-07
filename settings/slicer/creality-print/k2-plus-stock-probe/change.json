@@ -1,11 +1,14 @@
 {
   "date": "2026-10-07",
-  "applied_to_slicer": false,
+  "applied_to_slicer": true,
   "source": "Creality Print 7.3 system K2 Plus 0.4 mm machine preset",
   "required_change": "Pass chamber temperature and material into pinned Rcpilot START_PRINT",
   "changed_lines": 1,
   "preserved": "All remaining CFS load/cut/purge/tool-selection and prime-line commands",
   "reason": "Existing START_PRINT passes only bed and nozzle; package defaults an omitted chamber request to zero",
   "selected_upstream_commit": "547d63143a76ef632b253676369ead0c0c80b437",
-  "validation": "Text diff only. Actual slicing and printer execution pending."
+  "validation": "One-line startup difference verified against baseline; every remaining CFS/prime command identical. Active UI selection and actual sliced G-code pending.",
+  "application_scope": "Separate local user machine preset added; active UI selection and generated G-code verification pending. System preset unchanged.",
+  "machine_preset_name": "Creality K2 Plus 0.4 nozzle - Rcpilot stock probe",
+  "filament_process_settings_changed": false
 }
