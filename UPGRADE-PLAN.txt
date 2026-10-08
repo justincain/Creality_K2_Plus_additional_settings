@@ -103,3 +103,38 @@ invocation was rejected. Protected restart ready/motor-ready confirmed.
 Physical mid-print wipe/return NOT tested. Next step is a small supervised
 layer-by-layer print; sequential/by-object prints unsupported. Usage and
 rollback checklist: settings/local-features/quick-wipe/USE-AND-ROLLBACK.txt.
+
+OPEN TODO — NOZZLE CAMERA STREAM RELIABILITY — 2026-10-07
+Priority: fix and validate before relying on the nozzle feed during long prints.
+Status: investigation complete; stream fix deferred, not installed.
+
+Observed: the nozzle feed disappears after a few seconds. The ffmpeg process
+exited with Broken pipe / End of file, leaving a stale PID file and camera
+power on. The upstream script uses ffmpeg's single-connection HTTP listener.
+Fluidd's stream and snapshot URLs both point to that same listener; snapshot
+requests or viewer disconnects are possible triggers, not individually proven.
+
+Tasks:
+[ ] Provide a persistent MJPEG server that survives viewer disconnect/reconnect
+    and handles multiple viewers without terminating camera capture.
+[ ] Provide a separate snapshot endpoint and update only the nozzle camera's
+    Fluidd URLs; keep the chamber-camera entry intact.
+[ ] Make status report actual stream/capture health and handle stale PID files.
+[ ] Preserve the cooperative shell-command helper for ON, OFF, STATUS and
+    automatic OFF, plus the existing 600-second automatic camera shutoff.
+[ ] Back up affected files privately, document rollback, and commit/tag the
+    installed fix and validation checkpoint; do not stack another installer.
+[ ] Test idle viewing beyond the reported failure interval, repeated reconnects,
+    simultaneous viewers, snapshots during streaming, and manual/automatic OFF.
+    Confirm no orphan capture process and camera power off after shutdown.
+[ ] Verify camera ON/OFF/STATUS and streaming during a small supervised print,
+    checking Klipper responsiveness and absence of MCU timing faults before
+    another long print. Do not use a long print as the first motion test.
+
+Related checkpoint: the separate Klipper-blocking helper fix is installed;
+seven local tests and idle camera controls passed after power-cycle recovery.
+Commit 271c144 / tag k2-nozzle-camera-idle-verified-2026-10-07.
+That validation did not establish sustained viewing or mid-print operation.
+The prior long print failed after camera activation and was unrecoverable.
+Dirty/poor nozzle image inspection or replacement remains a separate deferred
+hardware task. No camera or printer operational changes made for this TODO.
