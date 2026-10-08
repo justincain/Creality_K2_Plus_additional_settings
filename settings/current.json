@@ -1,6 +1,6 @@
 {
-  "latest_verified_config_snapshot": "snapshots/2026-10-07-nozzle-camera-reactor-fix",
-  "deployment_state": "Core and optional features installed; Benchy accepted; long print failed after upstream camera command blocked Klipper. Local cooperative camera helper installed and compile-checked. Protected restart could not clear rpi MCU shutdown key298; power cycle and camera runtime validation pending. Physical mid-print camera and quick-wipe tests pending.",
+  "latest_verified_config_snapshot": "snapshots/2026-10-07-nozzle-camera-idle-verified",
+  "deployment_state": "Core and optional features installed; Benchy accepted; long print failed after upstream camera command blocked Klipper. Local cooperative camera helper installed. User power cycle cleared controller shutdown; idle camera startup, manual off and delayed off verified with printer responsive. Printer and motors ready, heaters off, camera off. Physical mid-print camera and quick-wipe tests pending.",
   "selected_repo": "https://github.com/Rcpilot33/k2-improvements",
   "selected_commit": "547d63143a76ef632b253676369ead0c0c80b437"
 }

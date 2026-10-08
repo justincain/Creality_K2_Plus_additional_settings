@@ -22,7 +22,13 @@ A protected Klippy host-process restart is required to load Python changes.
 FIRMWARE_RESTART alone does not reload cached Python modules.
 
 Validation
-See validation.json: local child-process tests and idle printer checks.
+Seven local child-process tests passed. Idle camera ON, manual OFF, and the
+existing delayed OFF callback passed after a user power cycle. During startup,
+56 printer queries completed with a maximum response time of 0.446 seconds.
+The delayed callback was tested at one second; normal activation still schedules
+600 seconds. Camera power GPIO was off and its process marker absent afterward.
+The protected restart had failed with key298; the power cycle restored readiness.
+See validation.json for the recorded checks.
 No motion, extrusion or heating was used to validate this fix. Physical
 mid-print camera operation still requires a small supervised print test before
 relying on it for another long job. The existing dirty/poor camera image is a

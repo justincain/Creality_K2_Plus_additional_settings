@@ -1,0 +1,47 @@
+{
+  "previous_checkpoint": "../2026-10-07-nozzle-camera-reactor-fix",
+  "config_baseline": "../2026-10-07-quick-wipe",
+  "change": "No further printer file changes; power-cycle recovery and idle runtime validation completed.",
+  "source": "../../local-features/nozzle-camera-reactor-fix/gcode_shell_command.py",
+  "sha256": "932322cfbc16880263382d73dce245672fe2c87b148858105743c52e06297701",
+  "validation": {
+    "local_tests_passed": 7,
+    "printer_python_version": "3.9.12",
+    "installed_sha256": "932322cfbc16880263382d73dce245672fe2c87b148858105743c52e06297701",
+    "recovery": "User power cycle cleared key298 after protected restart failed",
+    "printer_tests": [
+      {
+        "command": "NOZZLE_CAM_ON",
+        "elapsed_seconds": 7.423,
+        "responsive_queries": 20,
+        "max_query_seconds": 0.387
+      },
+      {
+        "command": "NOZZLE_CAM_OFF",
+        "elapsed_seconds": 0.477,
+        "responsive_queries": 1,
+        "max_query_seconds": 0.322
+      },
+      {
+        "command": "NOZZLE_CAM_ON",
+        "elapsed_seconds": 13.766,
+        "responsive_queries": 36,
+        "max_query_seconds": 0.446,
+        "startup_retry": true
+      }
+    ],
+    "automatic_off": "Verified existing delayed callback with 1-second test interval; GPIO and process checked separately",
+    "default_auto_off_seconds": 600,
+    "printer_ready": true,
+    "motor_ready": true,
+    "heaters_off": true,
+    "camera_left_off": true,
+    "motion_heating_extrusion_commands_sent": false,
+    "physical_mid_print_test": "pending",
+    "test_harness_note": "Initial final assertion expected OFF without Moonraker // response prefix. Confirmed actual successful responses without repeating camera operations.",
+    "camera_shutdown_check": {
+      "pidfile_present": false,
+      "power_gpio_value": "1 (off)"
+    }
+  }
+}
