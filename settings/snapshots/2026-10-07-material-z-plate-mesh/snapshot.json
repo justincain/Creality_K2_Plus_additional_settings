@@ -1,0 +1,45 @@
+{
+  "date": "2026-10-07",
+  "source_commit": "547d63143a76ef632b253676369ead0c0c80b437",
+  "printer_firmware": "1.1.6.1",
+  "cfs_firmware": "1.4.2",
+  "installed": [
+    "material-z-offsets",
+    "plate-aware-mesh"
+  ],
+  "verified": {
+    "protected_restart": true,
+    "motor_ready": true,
+    "heater_targets_zero": true,
+    "editor_open_cancel_without_save": true,
+    "fluidd_macro_category": "Z Offsets",
+    "legacy_and_four_plate_names": [
+      "85.0c_45.0c",
+      "epoxy_85.0c_45.0c",
+      "high_temp_85.0c_45.0c",
+      "textured_pei_85.0c_45.0c",
+      "custom_85.0c_45.0c"
+    ],
+    "existing_19x19_profiles_retained": true,
+    "offset_values_unchanged_zero": true,
+    "stock_printer_cfs_motor_params_files_unchanged": [
+      "printer.cfg",
+      "box.cfg",
+      "motor_control.cfg",
+      "printer_params.cfg"
+    ]
+  },
+  "not_tested": [
+    "New plate-specific mesh creation during a print",
+    "Browser rendering of Material Z Offsets dialog",
+    "Newly sliced plate-aware G-code"
+  ],
+  "private_backup": "/Users/jcain/AIFolders/K2-Plus-Optional-Editors-2026-10-07_184636",
+  "rollback": "Private before-config-source-ui-extras.tar.gz and fluidd-layout-before-private.json; restore affected config and links/remove newly added module, restore prior Fluidd macro metadata, then protected Klippy code restart. Restore saved slicer JSON if edited. Restoration not tested; backups exclude CFS/controller firmware.",
+  "slicer": {
+    "saved_profile_updated": "Creality K2 Plus 0.4 nozzle - Use This One",
+    "plate_selection": "curr_bed_type maps epoxy/high_temp/textured_pei/custom using pinned template",
+    "CFS_body_byte_for_byte_preserved": true,
+    "reload_reslice_verification": "Pending next uploaded G-code"
+  }
+}

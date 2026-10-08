@@ -1,6 +1,6 @@
 {
-  "latest_verified_config_snapshot": "snapshots/2026-10-07-warm-pctg-mesh",
-  "deployment_state": "Core/cameras installed, warm mesh persisted, re-sliced PCTG Benchy recorded completed; heater targets zero and motor ready; visual quality pending, long print not started",
+  "latest_verified_config_snapshot": "snapshots/2026-10-07-material-z-plate-mesh",
+  "deployment_state": "Core/cameras installed; warm mesh persisted; PCTG Benchy completed and user accepted quality except support attachment marks; material Z editor and plate-aware mesh installed, protected restart verified; long print not started",
   "selected_repo": "https://github.com/Rcpilot33/k2-improvements",
   "selected_commit": "547d63143a76ef632b253676369ead0c0c80b437"
 }

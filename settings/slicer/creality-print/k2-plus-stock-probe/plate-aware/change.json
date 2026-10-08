@@ -1,0 +1,8 @@
+{
+  "applied_to_saved_profile": true,
+  "ui_reload_and_generated_gcode_verification": "pending",
+  "source_commit": "547d63143a76ef632b253676369ead0c0c80b437",
+  "scope": "Plate selector only; entire multicolor/single-color CFS purge/wipe/prime body byte-for-byte preserved",
+  "source_template": "installer/extras/kamp-adaptive-purge/slicer-templates/creality-start-material-surface-profiles.gcode",
+  "material_offsets": "unchanged zero; PCTG registered on next START_PRINT"
+}

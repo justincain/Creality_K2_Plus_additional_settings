@@ -24,7 +24,7 @@ protection remained intact. Identical complete 19x19 default and 85.0c_45.0c
 profiles saved; protected restart and motor-ready verified. Mesh range 0.348 mm.
 All heater targets zero afterward. User ran the re-sliced PCTG Benchy; printer
 records completed, expected mesh and PA active, motors ready, heaters off.
-Visual quality pending inspection. Long print not started; pause/resume,
+User accepted visual quality except support attachment marks. Long print not started; pause/resume,
 cancellation, runout and multi-tool CFS behavior not tested. Runout warning inspected read-only; no filament detected and sensor
 disabled at idle; no sensor settings changed.
 User saved Creality Print machine preset: Creality K2 Plus 0.4 nozzle - Use This
@@ -77,3 +77,17 @@ historical references, not live deployment inputs. Local commits and snapshot ta
 PRINT-STEP INPUTS
 Bed clear and chamber door/lid closed confirmed before calibration. CFS slot,
 tuned PCTG Benchy file and long-print file are still needed for printing. Do not use factory PLA Benchy G-code by changing temperatures alone.
+
+OPTIONAL FEATURES CHECKPOINT - 2026-10-07
+Material Z Offsets editor and stock-probe Plate-aware saved meshes installed
+from the same pinned Rcpilot revision. One protected code reload/reset completed,
+printer and motor controllers ready. Editor open/cancel and all four plate-name
+previews verified without motion/heating; offsets remain zero. Existing saved
+19x19 profiles retained. Creality Print Use This One saved machine profile now
+passes SURFACE from the selected bed type; all CFS/flush/wipe/prime code preserved.
+Reload Creality Print and reslice/upload to verify the generated SURFACE value.
+New named plate-temperature combinations require the normal first-use mesh and
+soak; persist new profiles via protected Save Config & Restart after printing.
+Old G-code without SURFACE continues using the temperature-only mesh.
+Browser editor rendering and physical creation/reuse of a named plate mesh have
+not yet been tested. No new print started during this upgrade.

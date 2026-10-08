@@ -26,7 +26,8 @@
     "enabled": false
   },
   "sensor_setting_changes": "None manually made during inspection",
-  "visual_quality": "Pending user inspection",
+  "visual_quality": "User accepted: looks good except where supports attached",
   "lifecycle_validation": "Single-material CFS print completed. Deliberate pause/resume, cancellation, runout and multi-tool changes not tested.",
-  "long_print": "Not started; file selection and clear bed still required."
+  "long_print": "Not started; file selection and clear bed still required.",
+  "user_visual_assessment": "Looks good except where supports attached; accepted"
 }

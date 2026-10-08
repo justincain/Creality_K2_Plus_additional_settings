@@ -1,0 +1,40 @@
+Material Z Offsets
+Refresh Fluidd; Macros -> Z Offsets -> Material_Z_Offsets. Values remain zero.
+Bed up/closer makes the offset more negative; bed down/farther more positive.
+Save affects the next print and persists overrides without a restart.
+PCTG is added automatically at zero on its next START_PRINT; that first print
+uses DEFAULT, currently zero. Do not change offsets solely because the editor
+is available; the tested Benchy first layer already looked good.
+
+Plate-aware saved meshes
+Reopen Creality Print, select Use This One and the plate type actually installed,
+then reslice. Check START_PRINT includes SURFACE=epoxy, high_temp, textured_pei,
+or custom, plus the correct chamber temperature and material. Same-type sheets
+need unique manual SURFACE names if separate per-sheet meshes are desired.
+The first new plate/temperature combination incurs the normal soak and 19x19
+stock-probe mesh. After the print ends, Save Config & Restart persists it.
+Subsequent matching prints reuse it. Reseating/changing a plate may require
+deleting and recreating its mesh. Legacy G-code with no SURFACE keeps using the
+existing temperature-only profile. Existing meshes were not renamed/copied to
+an assumed physical plate.
+
+Rollback checklist (not executed or restoration-tested)
+1. Printer must be idle; all heater targets off. Retain a new current backup.
+2. Restore custom/main.cfg and custom/overrides.cfg, and the prior start_print.cfg
+   link from before-config-source-ui-extras.tar.gz in the private dated backup.
+   Preserve archive modes/symlinks. Compare changes since this checkpoint first.
+3. Remove newly added custom/material_z_offsets.cfg and custom/plate_aware_mesh.cfg
+   links, and /usr/share/klipper/klippy/extras/k2_material_z_offset_editor.py link.
+   These were absent before this upgrade. The pinned source may remain.
+4. Restore only the Fluidd macros database item from the prior private Fluidd
+   namespace export if undoing its new category; avoid unrelated database values.
+5. The shared Fluidd overlay was already installed and was not swapped by this
+   upgrade. Restore its release metadata only if comparison shows a difference.
+6. With Creality Print fully quit, restore the saved machine preset from
+   machine-preset-before-private.json; retain a backup of any subsequent edits.
+7. Run the pinned protected Klippy code restart helper, wait for ready AND
+   motor_ready, verify config loads and saved mesh/shapers remain. Do not home
+   while startup/recovery is incomplete.
+8. Confirm generated G-code and a small print before a long job.
+Archives/readability/checksums verified; restoration not tested. No controller
+or CFS firmware image is included and these backups do not downgrade firmware.
