@@ -22,11 +22,14 @@ Warm calibration completed at bed 85 C / chamber 45 C after five-minute soak.
 Package bed assist reached 105 C and restored 85 C; factory power-sharing
 protection remained intact. Identical complete 19x19 default and 85.0c_45.0c
 profiles saved; protected restart and motor-ready verified. Mesh range 0.348 mm.
-All heater targets zero afterward. No Benchy or long print has run; CFS lifecycle
-not tested. Runout warning inspected read-only; no filament detected and sensor
+All heater targets zero afterward. User ran the re-sliced PCTG Benchy; printer
+records completed, expected mesh and PA active, motors ready, heaters off.
+Visual quality pending inspection. Long print not started; pause/resume,
+cancellation, runout and multi-tool CFS behavior not tested. Runout warning inspected read-only; no filament detected and sensor
 disabled at idle; no sensor settings changed.
-Separate Rcpilot machine preset added to Creality Print 7.3; active selection and
-sliced-G-code verification pending. Tuned material/process profiles unchanged.
+User saved Creality Print machine preset: Creality K2 Plus 0.4 nozzle - Use This
+One. Re-sliced G-code verified with CHAMBER_TEMP=45 MATERIAL=PCTG and PA 0.105.
+Filament settings retained; latest user-sliced file is the tested Benchy.
 
 ORDER
 1. Fresh backup of printer config/calibrations, Moonraker database, affected host

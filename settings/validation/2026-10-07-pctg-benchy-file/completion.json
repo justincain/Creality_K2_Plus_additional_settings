@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-07",
+  "timezone": "America/Phoenix",
+  "file": "Unbenannt.stl_PCTG_1h33m23s.gcode",
+  "file_sha256": "10a5802da0b54b65182105c5f49bb73f86749de60a0a00cc474304a320e2f569",
+  "printer_recorded_status": "completed",
+  "start_time_local": "2026-10-07T15:54:59.263492-07:00",
+  "end_time_local": "2026-10-07T17:45:06.522247-07:00",
+  "printer_reported_print_seconds": 5778.197320879999,
+  "printer_reported_total_seconds": 6498.702184764999,
+  "preparation_difference_seconds": 720.5048638850003,
+  "active_mesh_profile": "85.0c_45.0c",
+  "pressure_advance_after_print": 0.105,
+  "heater_targets_after_print": {
+    "nozzle": 0,
+    "bed": 0,
+    "chamber": 0
+  },
+  "ready": true,
+  "motor_ready": true,
+  "paused": false,
+  "recent_error_responses": [],
+  "error_review_scope": "Recent Moonraker response buffer only; this is not a claim that every historical log was reviewed.",
+  "runout_observation": {
+    "filament_detected": false,
+    "enabled": false
+  },
+  "sensor_setting_changes": "None manually made during inspection",
+  "visual_quality": "Pending user inspection",
+  "lifecycle_validation": "Single-material CFS print completed. Deliberate pause/resume, cancellation, runout and multi-tool changes not tested.",
+  "long_print": "Not started; file selection and clear bed still required."
+}
