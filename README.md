@@ -25,3 +25,9 @@ configuration states; private full backups remain in AIFolders.
 
 Existing root configuration files are historical references. The custom profile-bed
 experiment in `experiments/` was rolled back and is not deployed.
+
+## Custom macros
+
+See the [custom macro index](custom-macros/README.md) for locally developed
+macros, their source, usage, validation status, and deployment checkpoint tags.
+Current entry: [QUICK_WIPE](settings/local-features/quick-wipe/quick_wipe.cfg).

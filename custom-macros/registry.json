@@ -1,0 +1,17 @@
+{
+  "macros": [
+    {
+      "command": "QUICK_WIPE",
+      "description": "Brief rear silicone-wiper visit with automatic return during an active print",
+      "source": "settings/local-features/quick-wipe/quick_wipe.cfg",
+      "tests": "settings/local-features/quick-wipe/test_quick_wipe.py",
+      "usage_and_rollback": "settings/local-features/quick-wipe/USE-AND-ROLLBACK.txt",
+      "validation": "settings/local-features/quick-wipe/validation.json",
+      "printer_path": "/mnt/UDISK/printer_data/config/custom/quick_wipe.cfg",
+      "source_sha256": "c0378192e129eb164b42f8240663365c4749e838815fe1cb25e085eb38e843eb",
+      "installed_commit": "e4e9b9d",
+      "checkpoint_tag": "k2-quick-wipe-installed-2026-10-07",
+      "status": "Installed; eight template tests and runtime no-motion checks passed; physical mid-print test pending"
+    }
+  ]
+}

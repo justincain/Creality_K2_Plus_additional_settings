@@ -12,3 +12,7 @@ rollback commands. Check source firmware and restore instructions before using
 a snapshot. Commit/tag each verified installation or adjustment separately.
 The stock calibration snapshot precedes the package bootstrap. Later source
 changes do not modify earlier snapshots. No push is performed automatically.
+
+Custom macro sources live in local-features/<feature>/ with their verification
+and rollback instructions. The top-level custom-macros/ directory indexes them
+and records source hashes and checkpoint tags in registry.json.
