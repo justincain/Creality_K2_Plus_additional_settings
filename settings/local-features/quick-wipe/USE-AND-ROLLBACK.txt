@@ -1,0 +1,36 @@
+QUICK_WIPE - local K2 Plus stock wiper macro
+
+Refresh Fluidd; Macros -> Nozzle Maintenance -> Quick_Wipe.
+Or run QUICK_WIPE in the console during an active layer-by-layer test print.
+QUICK_WIPE DRY_RUN=1 previews settings and never moves.
+Defaults: 5mm bed-lowering clearance (at least Z50, matching stock pause), 0.6mm balanced retract/unretract, one
+cycle consisting of the stock left/right silicone-wiper circles, XY travel
+120mm/s, wipe 80mm/s, Z 10mm/s. LIFT=5..15, RETRACT=0..2, WIPES=1..3.
+Actual speed remains subject to the printer's existing velocity/acceleration
+limits. G-code feedrate, absolute/relative modes, extrusion origin and factors
+are restored; no heater, fan, PA, mesh or acceleration changes are commanded.
+No pause/resume, cutting, load/unload, CFS slot selection or purge is invoked.
+Stock SET_LIMITS temporarily permits the rear service area; RESTORE_LIMITS
+returns XY to stock rail limits after leaving the wiper.
+
+Validation status
+Eight local template tests passed. Runtime preview emitted no movement; an
+actual idle call was rejected before any motion. Config loaded successfully
+and printer/motors are ready. Physical wiping/return remains UNTESTED.
+Use a small supervised test print for the first real invocation. Check clean
+travel, bed lift, rear-wiper engagement, return, next-layer extrusion, and
+print continuity before using it on a long print.
+Do not use sequential/by-object printing: prior taller completed parts may
+block travel. It does not detect part warping or toolhead clearance hazards.
+It is intended for residue on the nozzle exterior, not internal clog removal.
+A small mark or string at the interrupted location is possible.
+
+Rollback (restoration not tested)
+While idle with heaters off, remove [include quick_wipe.cfg] from custom/main.cfg
+(or restore main-before.cfg only if no later includes were added), remove
+custom/quick_wipe.cfg, restore only the prior Fluidd macros database item from
+fluidd-before-private.json if removing the new UI entry, then run the pinned
+protected firmware_restart.sh helper and verify printer AND motor readiness.
+Private before/after config archives preserve original symlinks and permissions;
+existing pinned source targets are in previous project backups. Backups are
+not complete controller/CFS firmware images and are not tested restorations.

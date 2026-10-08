@@ -1,0 +1,22 @@
+{
+  "date": "2026-10-07",
+  "upstream_pin": "547d63143a76ef632b253676369ead0c0c80b437",
+  "feature": "Local QUICK_WIPE stock rear-wiper macro",
+  "verified": {
+    "template_tests": 8,
+    "runtime_preview_no_motion": true,
+    "idle_real_call_rejected_without_motion": true,
+    "protected_restart_ready_motor_ready": true,
+    "heater_targets_zero": true,
+    "deployed_source_exact_match": true,
+    "existing_stock_cfs_and_offsets_unchanged": true
+  },
+  "physical_validation": "NOT tested; first real use must be a small layer-by-layer test print, not a long job",
+  "limitations": [
+    "No geometric inspection for completed tall objects: sequential/by-object prints unsupported",
+    "Requires active unpaused virtual-SD print, hot nozzle, homed XYZ, ready motors, normal XY coordinates, current XY inside 0..350, and stock Z50/5mm clearance plus 10mm travel-limit margin",
+    "Unexpected motion faults are not automatically recovered; stop and inspect",
+    "This clears external nozzle residue; it is not a clog-removal or filament-purge routine"
+  ],
+  "private_backup": "/Users/jcain/AIFolders/K2-Plus-Quick-Wipe-2026-10-07_191420"
+}

@@ -91,3 +91,15 @@ soak; persist new profiles via protected Save Config & Restart after printing.
 Old G-code without SURFACE continues using the temperature-only mesh.
 Browser editor rendering and physical creation/reuse of a named plate mesh have
 not yet been tested. No new print started during this upgrade.
+
+QUICK WIPE CHECKPOINT - 2026-10-07
+Local QUICK_WIPE macro installed independently of pinned Rcpilot source.
+Fluidd Nozzle Maintenance category -> Quick_Wipe; command QUICK_WIPE.
+Defaults: balanced 0.6mm retraction, at least 5mm lift and stock minimum Z50
+clearance, one pair of silicone-wiper circles, return XY before lowering bed.
+No heater/fan changes, purge, cutting, CFS slot change, pause/resume or homing.
+Eight template tests passed. Runtime preview produced no movement and idle
+invocation was rejected. Protected restart ready/motor-ready confirmed.
+Physical mid-print wipe/return NOT tested. Next step is a small supervised
+layer-by-layer print; sequential/by-object prints unsupported. Usage and
+rollback checklist: settings/local-features/quick-wipe/USE-AND-ROLLBACK.txt.
