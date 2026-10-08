@@ -1,0 +1,40 @@
+Nozzle camera cooperative shell-command fix
+
+Baseline: Rcpilot33/k2-improvements 547d63143a76ef632b253676369ead0c0c80b437.
+The installed upstream shell-command helper used Popen.communicate(timeout),
+blocking Klipper's reactor during multi-second camera startup and shutdown.
+The failed long print's nozzle MCU reported "Stepper too far in past" about
+7.5 seconds after NOZZLE_CAM_ON. This supports reactor starvation as the cause.
+
+The local helper polls child completion and drains nonblocking pipes, yielding
+to Klipper every 50 ms. Pipe reads and captured diagnostics are bounded, final
+output is collected, and timeouts kill the child without a blocking wait.
+All registered shell commands use this helper, including manual camera OFF
+and the existing ten-minute delayed OFF. Camera macros and the stream script
+remain unchanged; no permanent restriction on camera use during printing was
+added. Streaming settings remain 1280x720 at 5 fps on the stock video device.
+
+Deployment replaces the module's symlink with a regular 0644 root-owned file:
+/usr/share/klipper/klippy/extras/gcode_shell_command.py
+The pinned upstream source file is unchanged. Re-running the nozzle-camera
+installer or an upstream update can replace this fix; compare hashes first.
+A protected Klippy host-process restart is required to load Python changes.
+FIRMWARE_RESTART alone does not reload cached Python modules.
+
+Validation
+See validation.json: local child-process tests and idle printer checks.
+No motion, extrusion or heating was used to validate this fix. Physical
+mid-print camera operation still requires a small supervised print test before
+relying on it for another long job. The existing dirty/poor camera image is a
+separate deferred hardware issue. This fix does not address the earlier fan
+warning or alter fan protections, CFS behavior, thermal limits, or QUICK_WIPE.
+
+Rollback (restoration not tested)
+With no active job, replace the regular module atomically with a symlink to:
+/mnt/UDISK/root/k2-improvements/installer/extras/nozzle-camera/gcode_shell_command.py
+Then run the pinned scripts/klippy_code_restart.sh protected restart and verify
+both printer readiness and motor_ready. This restores the blocking upstream
+behavior, so avoid camera activation or automatic shutdown during printing.
+Private before/after archives and incident logs are under the dated
+K2-Plus-Nozzle-Camera-Fix directory in AIFolders. Archive readability and hashes
+were checked; these are not tested restorations or controller firmware images.

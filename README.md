@@ -31,3 +31,9 @@ experiment in `experiments/` was rolled back and is not deployed.
 See the [custom macro index](custom-macros/README.md) for locally developed
 macros, their source, usage, validation status, and deployment checkpoint tags.
 Current entry: [QUICK_WIPE](settings/local-features/quick-wipe/quick_wipe.cfg).
+
+## Local camera fix
+
+The [nozzle-camera reactor fix](settings/local-features/nozzle-camera-reactor-fix/USE-AND-ROLLBACK.txt)
+keeps Klipper responsive while camera commands run, including automatic shutoff.
+See its validation record before using it during a long print.

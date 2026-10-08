@@ -1,0 +1,18 @@
+{
+  "config_baseline": "../2026-10-07-quick-wipe",
+  "change": "Only installed shell-command Python helper replaced; nozzle camera macro and script unchanged.",
+  "source": "../../local-features/nozzle-camera-reactor-fix/gcode_shell_command.py",
+  "sha256": "932322cfbc16880263382d73dce245672fe2c87b148858105743c52e06297701",
+  "failed_print": "Long PCTG print failed after nozzle camera activation; user confirmed unrecoverable.",
+  "mesh_note": "Before-fix API backup contains saved default and 85.0c_45.0c profiles only, no pending save. The unsaved plate-specific mesh was already absent when backup began.",
+  "validation": {
+    "local_tests_passed": 7,
+    "printer_python_version": "3.9.12",
+    "printer_compile_check": "passed before atomic install",
+    "installed_sha256": "932322cfbc16880263382d73dce245672fe2c87b148858105743c52e06297701",
+    "protected_restart": "failed: rpi MCU remains in shutdown, key298",
+    "camera_runtime_tests": "pending power cycle",
+    "physical_mid_print_test": "pending",
+    "default_auto_off_seconds": 600
+  }
+}
